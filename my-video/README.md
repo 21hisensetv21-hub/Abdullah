@@ -1,41 +1,29 @@
-# Remotion video
+# Red and White Lesions: MCQ revision video
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+A 14:49 study video built with [Remotion](https://www.remotion.dev). It covers seven lesion families, ten practice questions and a fast recap.
 
-Welcome to your Remotion project!
-
-## Commands
-
-**Install Dependencies**
+## Make the video
 
 ```console
 npm i --loglevel=error
-```
-
-**Start Preview**
-
-```console
 npm run dev
+npx remotion render RedAndWhiteLesions out/red-and-white-lesions.mp4 --gl=swangle
 ```
 
-**Render video**
+`npm run dev` opens the preview, where each scene is also listed on its own under "Scenes". `--gl=swangle` lets the 3D tongue render on a computer without a graphics card.
 
-```console
-npx remotion render
-```
+## Lecture photos
 
-**Upgrade Remotion**
+The clinical photos are textbook material, so they are not in this repository. Without them the video still renders, with a labelled box in place of each photo. To restore them, put the image files in `public/lecture/`.
 
-```console
-npx remotion upgrade
-```
+## Change the narration
+
+1. Edit `narration/script.txt`. `## name` starts a scene, and `{name}` marks the moment something appears on screen.
+2. Fix any mispronounced word in `narration/pronounce.json`.
+3. Run `python narration/build_voice.py` to rebuild the voice and `src/timings.json`. It needs the free Kokoro voice model; the top of that file says where to put it.
+4. Run `node narration/captions.mjs out/red-and-white-lesions` to rebuild the subtitles and chapter list.
+
+The scenes follow `src/timings.json`, so they move with the narration.
 
 ## Docs
 

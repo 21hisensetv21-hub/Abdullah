@@ -5,3 +5,9 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Clinical photos come from the lectures (textbook copyright), so they stay out of this public repo
+public/lecture
+# Voice model files, see narration/build_voice.py
+narration/models
+__pycache__
