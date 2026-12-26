@@ -1,5 +1,47 @@
 {
   "skills": {
+    "acestep": {
+      "commit": "2e59c9d00d62c86ddb3d3b779203a20663f001f7",
+      "computedHash": "56be56f00c9f4b04ea982faa3ad7c069e0918739a5d254919bdd33b4de8b2388",
+      "skillPath": ".claude/skills/acestep/SKILL.md",
+      "source": "ACE-Music/ACE-Step-1.5",
+      "sourceType": "github"
+    },
+    "acestep-docs": {
+      "commit": "2e59c9d00d62c86ddb3d3b779203a20663f001f7",
+      "computedHash": "a5dc776673807ac43a52e5c9d4548adb6cdf8bf738ba04175490d3b656a67629",
+      "skillPath": ".claude/skills/acestep-docs/SKILL.md",
+      "source": "ACE-Music/ACE-Step-1.5",
+      "sourceType": "github"
+    },
+    "acestep-lyrics-transcription": {
+      "commit": "2e59c9d00d62c86ddb3d3b779203a20663f001f7",
+      "computedHash": "c368a71dd4ccb9f20312d6b0ff782b1562b631d31592100247235ec6c90fba00",
+      "skillPath": ".claude/skills/acestep-lyrics-transcription/SKILL.md",
+      "source": "ACE-Music/ACE-Step-1.5",
+      "sourceType": "github"
+    },
+    "acestep-simplemv": {
+      "commit": "2e59c9d00d62c86ddb3d3b779203a20663f001f7",
+      "computedHash": "3b44cb98b414316a8dfcf111dc2f64b9d3ec63b0da9236133c4727354364a68a",
+      "skillPath": ".claude/skills/acestep-simplemv/SKILL.md",
+      "source": "ACE-Music/ACE-Step-1.5",
+      "sourceType": "github"
+    },
+    "acestep-songwriting": {
+      "commit": "2e59c9d00d62c86ddb3d3b779203a20663f001f7",
+      "computedHash": "c2749efd8832db5087815519b6e4be3ab97a6130ff43fa4aa7122cfde8cea3fd",
+      "skillPath": ".claude/skills/acestep-songwriting/SKILL.md",
+      "source": "ACE-Music/ACE-Step-1.5",
+      "sourceType": "github"
+    },
+    "acestep-thumbnail": {
+      "commit": "2e59c9d00d62c86ddb3d3b779203a20663f001f7",
+      "computedHash": "d88bf4d52c75e2210956234e64e839a3d6b1ed086c154043a0e2dc9297540f85",
+      "skillPath": ".claude/skills/acestep-thumbnail/SKILL.md",
+      "source": "ACE-Music/ACE-Step-1.5",
+      "sourceType": "github"
+    },
     "animate": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "computedHash": "5aaabe90aed10d2d3b0863e55aa97771454848e14ec9b6963923332facb06f5f",
@@ -28,6 +70,13 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "anime-studio": {
+      "commit": "5e97faa1dc9b174b859abc9b3598cc43304578ea",
+      "computedHash": "6d435a006701ce1a4a65527544cb65579683cbb308c8b304eaa94e766c5be3fe",
+      "skillPath": "skills/anime-studio/SKILL.md",
+      "source": "seeconever/anime-studio",
+      "sourceType": "github"
+    },
     "apple-design": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "computedHash": "51f46a0bb090131ec3eaff35e66e931564d9064aaf053a0498e4667471627fee",
@@ -49,11 +98,25 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "blender-anime-reconstruction": {
+      "commit": "c4f669bee5eaa0b5641d56f06339e586242f1efb",
+      "computedHash": "78091539d5235342bf31108fa8d5500af14fb410335a500efd12484b42efdfa3",
+      "skillPath": "blender-anime-reconstruction/SKILL.md",
+      "source": "cclodty/blender-anime-reconstruction",
+      "sourceType": "github"
+    },
     "break-ui": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "computedHash": "90992bd71726c52f6c5e06291c8784c13e52f048519b82666fe1350b6b233767",
       "skillPath": "skills/break-ui/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "character-refs": {
+      "commit": "3a95d5ff00425eb508e22a924105e132a2dbf74f",
+      "computedHash": "b9aee2476e0e3494085200307bc8551c7421daffb1e177725b1c446eb69d148f",
+      "skillPath": "skills/character-refs/SKILL.md",
+      "source": "eternityspring/shuohao-skills",
       "sourceType": "github"
     },
     "choreograph": {
@@ -63,11 +126,32 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "cinematic-director": {
+      "commit": "dbe209a94fb1858ce496dd1a2c65778c99d7d614",
+      "computedHash": "fc738d30d08de279b261a397be59e2ae302f8b82d10f39c90bf80bc758ccf030",
+      "skillPath": "SKILL.md",
+      "source": "wuwangzhang1216/DirectorSKILL",
+      "sourceType": "github"
+    },
     "emil-design-eng": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "computedHash": "04a0079d8c7ffa2223872da7ec4422608ceefa5e07b714355ed9b7000c028b3d",
       "skillPath": "skills/emil-design-eng/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "ffmpeg-skill": {
+      "commit": "0fb5316d31e568f06b5c96856d1f892d503e3449",
+      "computedHash": "ba73352fb9b0dee38985c261305f9a2ad6cc872ccd535fd14124c03b6b7b4db9",
+      "skillPath": "skills/ffmpeg-skill/SKILL.md",
+      "source": "kajisho5/ffmpeg-skill",
+      "sourceType": "github"
+    },
+    "figma": {
+      "commit": "c898cacac70bf403d886fa32218b8212b699b416",
+      "computedHash": "cb01f2b7b1b5eeaf8fc2985ff3b417bf07c5a41d845b4f8a9e58ea31382bdb5e",
+      "skillPath": "skills/figma/SKILL.md",
+      "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
     "find-animation-opportunities": {
@@ -147,6 +231,69 @@
       "source": "greensock/gsap-skills",
       "sourceType": "github"
     },
+    "html-anime-camera": {
+      "commit": "34a5b6a2f8e3669313bbf900f129a3e6f3d909af",
+      "computedHash": "9e595afcc118da205306738ef2b73fec143f7306ee5be12a1c6dec195e89164a",
+      "skillPath": "skills/html-anime-camera/SKILL.md",
+      "source": "blixvip/html-anime",
+      "sourceType": "github"
+    },
+    "html-anime-cel": {
+      "commit": "34a5b6a2f8e3669313bbf900f129a3e6f3d909af",
+      "computedHash": "ea03f04e9bc02df4b7534d382e996f0f42369f6cfd591aa18bde9fcf91cc0cad",
+      "skillPath": "skills/html-anime-cel/SKILL.md",
+      "source": "blixvip/html-anime",
+      "sourceType": "github"
+    },
+    "html-anime-continuity": {
+      "commit": "34a5b6a2f8e3669313bbf900f129a3e6f3d909af",
+      "computedHash": "acb11a97093676a82c5664fac1d24162de026d362dc25934465a889c63b07fb6",
+      "skillPath": "skills/html-anime-continuity/SKILL.md",
+      "source": "blixvip/html-anime",
+      "sourceType": "github"
+    },
+    "html-anime-direct": {
+      "commit": "34a5b6a2f8e3669313bbf900f129a3e6f3d909af",
+      "computedHash": "6f1a36d3ea7c441f580ac01f8988ae9475f413063de633fc38d2c69b4a82c338",
+      "skillPath": "skills/html-anime-direct/SKILL.md",
+      "source": "blixvip/html-anime",
+      "sourceType": "github"
+    },
+    "html-anime-render": {
+      "commit": "34a5b6a2f8e3669313bbf900f129a3e6f3d909af",
+      "computedHash": "9bb990b399e802bd25730a27dc36feaeeffdde7d81996fb0a5da76f83c969e46",
+      "skillPath": "skills/html-anime-render/SKILL.md",
+      "source": "blixvip/html-anime",
+      "sourceType": "github"
+    },
+    "html-anime-timing": {
+      "commit": "34a5b6a2f8e3669313bbf900f129a3e6f3d909af",
+      "computedHash": "a37df796184b86376df175de0f804305ea6a9c3e5d1f1b566ba09ef0bdd57b67",
+      "skillPath": "skills/html-anime-timing/SKILL.md",
+      "source": "blixvip/html-anime",
+      "sourceType": "github"
+    },
+    "hyperframes": {
+      "commit": "c898cacac70bf403d886fa32218b8212b699b416",
+      "computedHash": "fed99438cf08f5acc7ff06605e2e16340ef1a94b847853ed45c191606119b2d1",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "c898cacac70bf403d886fa32218b8212b699b416",
+      "computedHash": "a962f1d3719fcab7eb5ed001c5d1246df30a1258715432bca60ecc03cef6ac4e",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-registry": {
+      "commit": "c898cacac70bf403d886fa32218b8212b699b416",
+      "computedHash": "e42dc988157fc59f9ec9f0b0cc4b8e6b597519970b0c845ffa035920cbeda06a",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "improve-animations": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "computedHash": "3a6263db7692f53f1718bc95e68cedbcd11dabf0f74aca07da1031d5ea204a93",
@@ -168,11 +315,60 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "media-use": {
+      "commit": "c898cacac70bf403d886fa32218b8212b699b416",
+      "computedHash": "b892251fc87199beaaf4a5538401afce9787f1782b6435b71d126b6f6205ed8c",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "mobile-native": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "computedHash": "5a0abd703e9dbe3fa2da28e839097454bafeaac60a6d804be372af5c92f72768",
       "skillPath": "skills/mobile-native/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "novel-art": {
+      "commit": "3a95d5ff00425eb508e22a924105e132a2dbf74f",
+      "computedHash": "b28583931662f453d41a0b746d02d352248f078347701528fd9d7cca34015e20",
+      "skillPath": "skills/novel-art/SKILL.md",
+      "source": "eternityspring/shuohao-skills",
+      "sourceType": "github"
+    },
+    "novel-characters": {
+      "commit": "3a95d5ff00425eb508e22a924105e132a2dbf74f",
+      "computedHash": "952a14bbc29c77f8746e31ad7a8823c7122b8560f533010ba3fd26ca95723bbe",
+      "skillPath": "skills/novel-characters/SKILL.md",
+      "source": "eternityspring/shuohao-skills",
+      "sourceType": "github"
+    },
+    "novel-outline": {
+      "commit": "3a95d5ff00425eb508e22a924105e132a2dbf74f",
+      "computedHash": "949ca6ff6feeaa7a0b9142768827eb5ee06014e1acb433c7536a0442a7d69b21",
+      "skillPath": "skills/novel-outline/SKILL.md",
+      "source": "eternityspring/shuohao-skills",
+      "sourceType": "github"
+    },
+    "novel-script": {
+      "commit": "3a95d5ff00425eb508e22a924105e132a2dbf74f",
+      "computedHash": "d6050e16f7c7903d0c7b3d694ff190f1708cc81514701c2f6f5a312f6a87b99f",
+      "skillPath": "skills/novel-script/SKILL.md",
+      "source": "eternityspring/shuohao-skills",
+      "sourceType": "github"
+    },
+    "novel-staging": {
+      "commit": "3a95d5ff00425eb508e22a924105e132a2dbf74f",
+      "computedHash": "36475d66e80f8dfcc80d6372a3a5bee250e6edcd8b3908405936ee71bef1a409",
+      "skillPath": "skills/novel-staging/SKILL.md",
+      "source": "eternityspring/shuohao-skills",
+      "sourceType": "github"
+    },
+    "novel-storyboard": {
+      "commit": "3a95d5ff00425eb508e22a924105e132a2dbf74f",
+      "computedHash": "1278a8964815f1ffd54fc5ecdb25c9492f8bf695bda740bd6164fab5da612890",
+      "skillPath": "skills/novel-storyboard/SKILL.md",
+      "source": "eternityspring/shuohao-skills",
       "sourceType": "github"
     },
     "pick-ui-library": {
@@ -267,6 +463,13 @@
       "source": "remotion-dev/skills",
       "sourceType": "github"
     },
+    "remotion-to-hyperframes": {
+      "commit": "c898cacac70bf403d886fa32218b8212b699b416",
+      "computedHash": "8ac2107549313fa00e084231b21f108b3b45a25a2c21b520ab2ef9b713cebf3c",
+      "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "remotion-upgrade": {
       "computedHash": "c5f72e7f61311cdcb4040077c602773531f7806f2af0b186f10abc7517a07f75",
       "skillPath": "skills/remotion-upgrade/SKILL.md",
@@ -280,6 +483,13 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "reverse-any-video": {
+      "commit": "c898cacac70bf403d886fa32218b8212b699b416",
+      "computedHash": "731a6f58d42bccd0dbc5c44e4f33d14447a012a1bf0d33f642b9d4805e5e3f9f",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "review-animations": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "computedHash": "8215466a2b0eda64c03974209488d6e084623e7e867d59180f63cc4f0f794338",
@@ -287,11 +497,39 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "sakuga-vfx": {
+      "commit": "32ff1acf808b23ef773b5d3e753b584fb4d17e20",
+      "computedHash": "30246572601738c7b0ec72b544d4d6505612c125521cbf71de033c0ede63f31c",
+      "skillPath": "skills/sakuga-vfx/SKILL.md",
+      "source": "finktheartist/sakuga-vfx",
+      "sourceType": "github"
+    },
+    "slideshow": {
+      "commit": "c898cacac70bf403d886fa32218b8212b699b416",
+      "computedHash": "eff3c03fa826cf6005966b4cdd175ca88bd3e5ab5ecb5dc774ed39b29491ddbc",
+      "skillPath": "skills/slideshow/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "style-sampling": {
+      "commit": "c898cacac70bf403d886fa32218b8212b699b416",
+      "computedHash": "aceca3ba956565cb4de087d317c9f539eb9d79dacefc7a3f23e9e3c2c186d806",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "ui-research": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "computedHash": "8e48f4168e89545e4ae8e392e6d50cb8f8add1dbb1d4a4b77ca54d2510776cc9",
       "skillPath": "skills/ui-research/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "vocaloid-style-mv": {
+      "commit": "1b13be4d16691efec540ef6aee25ed8a0ca5c317",
+      "computedHash": "5650902f863df36dd454451ee2fe483d160f03bb57dd14ef5bdb80feaf0e0a85",
+      "skillPath": "skills/vocaloid-style-mv/SKILL.md",
+      "source": "EGSECDA/vocaloid-style-mv-pipeline",
       "sourceType": "github"
     },
     "write-swift": {
