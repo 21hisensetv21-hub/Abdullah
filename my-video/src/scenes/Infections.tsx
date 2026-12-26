@@ -1,4 +1,5 @@
 import React from "react";
+import { BiteCollapse, CandidaField, DentureLid, Guard } from "../kit/Explain";
 
 import { Cue, Phase } from "../kit/motion";
 import { Fact, Ident, K, Lesion, Page, Photo, Swatch, Tip, Title } from "../kit/parts";
@@ -84,18 +85,52 @@ export const Candida: React.FC = () => (
 
 export const Thrush: React.FC = () => (
   <Page family={1} done={0.16}>
-    <Lesion title="Pseudomembranous candidiasis" titleSize={84} photo={<Photo name="thrush" width={860} height={620} caption="Thrush on the soft palate and uvula" />}>
-      <Ident items={[["Colour", <><Swatch kind="white" />White</>], ["Form", "Acute: thrush"]]} />
-      <Fact at="a">
-        White plaques, <K>loosely attached</K>: dead epithelial cells, fungal mycelium and neutrophils
-      </Fact>
-      <Fact at="b">
-        Patients on <K>antibiotics</K> or <K>immunosuppressants</K>
-      </Fact>
-      <Fact at="b" how="note" size={36} style={{ color: C.soft }}>
-        Chronic form: with inhalers
-      </Fact>
-    </Lesion>
+    <Phase from="start" to="n">
+      <Lesion title="Pseudomembranous candidiasis" titleSize={84} photo={<Photo name="thrush" width={860} height={620} caption="Thrush on the soft palate and uvula" />}>
+        <Ident
+          items={[
+            [
+              "Colour",
+              <>
+                <Swatch kind="white" />
+                White
+              </>,
+            ],
+            ["Form", "Acute: thrush"],
+          ]}
+        />
+        <Fact at="m">
+          Pseudo = false. A <K>false membrane</K>
+        </Fact>
+        <Fact at="a">Dead epithelial cells, fungal mycelium and neutrophils</Fact>
+        <Fact at="w">
+          <K>Loosely attached</K>: you can wipe it away
+        </Fact>
+      </Lesion>
+    </Phase>
+    <Phase from="n" to="end!">
+      <div style={{ position: "absolute", left: 96, top: 172, width: 800, display: "flex", flexDirection: "column", gap: 34 }}>
+        <Title at="n" size={92}>
+          Who gets thrush?
+        </Title>
+        <Fact at="n1">Candida lives in many healthy mouths and causes no trouble.</Fact>
+        <Fact at="n2" size={38} style={{ color: C.soft, marginTop: 10 }}>
+          Two things keep it under control:
+        </Fact>
+        <Guard at="n2" lost="b1" by="lost with antibiotics">
+          Bacteria
+        </Guard>
+        <Guard at="n3" lost="b2" by="lost with immunosuppressants">
+          Immune system
+        </Guard>
+        <Tip at="b3" style={{ marginTop: 20 }}>
+          Lose either one, and Candida takes over.
+        </Tip>
+      </div>
+      <div style={{ position: "absolute", right: 96, top: 172 }}>
+        <CandidaField show="n1" lose="b1" grow="b3" />
+      </div>
+    </Phase>
   </Page>
 );
 
@@ -103,7 +138,18 @@ export const Erythematous: React.FC = () => (
   <Page family={1} done={0.22}>
     <Phase from="start" to="c">
       <Lesion title="Erythematous candidiasis" photo={<Photo name="erythematous" width={860} height={620} caption="Red area in the midline of the palate" />}>
-        <Ident items={[["Colour", <><Swatch kind="red" />Red</>], ["Old name", "Atrophic candidiasis"]]} />
+        <Ident
+          items={[
+            [
+              "Colour",
+              <>
+                <Swatch kind="red" />
+                Red
+              </>,
+            ],
+            ["Old name", "Atrophic candidiasis"],
+          ]}
+        />
         <Fact at="a">
           <K>Palate</K> and <K>dorsum of the tongue</K>
         </Fact>
@@ -114,44 +160,75 @@ export const Erythematous: React.FC = () => (
     </Phase>
     <Phase from="c" to="end!">
       <div style={{ position: "absolute", left: 96, top: 170 }}>
-        <Title size={84}>Look at the border</Title>
+        <Phase from="c" to="c3">
+          <Title size={84} style={{ width: 1700 }}>
+            Two red lesions. One can be cancer
+          </Title>
+        </Phase>
+        <Phase from="c3" to="end!">
+          <Title size={84} style={{ width: 1700 }}>
+            Look at the border
+          </Title>
+        </Phase>
       </div>
       <Cue at="c" style={{ position: "absolute", left: 96, top: 300 }}>
-        <Photo name="erythematous" width={840} height={500} rings={[{ at: "c", x: 47, y: 50, rx: 24, ry: 47, dashed: true }]} />
-        <div style={{ fontSize: 60, fontWeight: 750, marginTop: 20 }}>
+        <Photo name="erythematous" width={840} height={500} rings={[{ at: "c3", x: 47, y: 50, rx: 24, ry: 47, dashed: true }]} />
+        <Cue at="c3" style={{ fontSize: 60, fontWeight: 750, marginTop: 20 }}>
           <span style={{ color: C.blood }}>Diffuse</span>: candidiasis
-        </div>
+        </Cue>
       </Cue>
-      <Cue at="d" style={{ position: "absolute", right: 96, top: 300 }}>
+      <Cue at="c" style={{ position: "absolute", right: 96, top: 300 }}>
         <Photo name="erythroplakia" width={840} height={500} position="50% 30%" rings={[{ at: "d", x: 49, y: 39, rx: 14, ry: 30, rotate: 12 }]} />
-        <div style={{ fontSize: 60, fontWeight: 750, marginTop: 20 }}>
+        <Cue at="d" style={{ fontSize: 60, fontWeight: 750, marginTop: 20 }}>
           <span style={{ color: C.blood }}>Sharp</span>: erythroplakia
-        </div>
+        </Cue>
       </Cue>
+      <Tip at="e" style={{ position: "absolute", left: 96, right: 96, top: 930, textAlign: "center", fontSize: 46 }}>
+        Fuzzy edge: think fungus. Sharp edge: think danger.
+      </Tip>
     </Phase>
   </Page>
 );
 
 export const PlaqueType: React.FC = () => (
   <Page family={1} done={0.3}>
-    <div style={{ position: "absolute", left: 96, top: 172, width: 1720 }}>
-      <Cue at="h" how="lead">
-        <Title size={104}>Chronic plaque-type and nodular candidiasis</Title>
-        <div style={{ fontSize: 44, color: C.soft, marginTop: 24 }}>Old name: candidal leukoplakia</div>
-      </Cue>
-    </div>
-    <div style={{ position: "absolute", left: 96, right: 96, top: 530 }}>
-      <Fact at="a" size={54} style={{ borderTop: `3px solid ${C.ink}`, padding: "24px 0" }}>
-        <Swatch kind="white" size={46} />
-        White plaque that <K>cannot be removed</K>
-      </Fact>
-      <Fact at="b" size={54} style={{ borderTop: `2px solid ${C.line}`, padding: "24px 0" }}>
-        Can look <K>identical to leukoplakia</K>
-      </Fact>
-      <Fact at="c" size={54} style={{ borderTop: `2px solid ${C.line}`, padding: "24px 0" }}>
-        Linked with moderate to severe <K>dysplasia</K> and <K>malignant transformation</K>
-      </Fact>
-    </div>
+    <Phase from="start" to="e">
+      <div style={{ position: "absolute", left: 96, top: 172, width: 1720 }}>
+        <Cue at="h" how="lead">
+          <Title size={104}>Chronic plaque-type and nodular candidiasis</Title>
+          <div style={{ fontSize: 44, color: C.soft, marginTop: 24 }}>Old name: candidal leukoplakia</div>
+        </Cue>
+      </div>
+      <div style={{ position: "absolute", left: 96, right: 96, top: 530 }}>
+        <Fact at="a" size={54} style={{ borderTop: `3px solid ${C.ink}`, padding: "24px 0" }}>
+          <Swatch kind="white" size={46} />
+          White plaque that <K>cannot be removed</K>
+        </Fact>
+        <Fact at="b" size={54} style={{ borderTop: `2px solid ${C.line}`, padding: "24px 0" }}>
+          Can look <K>identical to leukoplakia</K>
+        </Fact>
+        <Fact at="c" size={54} style={{ borderTop: `2px solid ${C.line}`, padding: "24px 0" }}>
+          Linked with moderate to severe <K>dysplasia</K> and <K>malignant transformation</K>
+        </Fact>
+      </div>
+    </Phase>
+    <Phase from="e" to="end!">
+      <div style={{ position: "absolute", left: 96, right: 96, top: 172 }}>
+        <Title size={104}>White? Try to wipe it</Title>
+      </div>
+      {(
+        [
+          [96, "It wipes off", "Thrush", C.white, C.ink, C.ink],
+          [984, "It stays", "Plaque-type candidiasis, or leukoplakia", C.drape, C.white, C.white],
+        ] as [number, string, string, string, string, string][]
+      ).map(([left, test, dx, background, color, line]) => (
+        <div key={test} style={{ position: "absolute", left, top: 400, width: 840, height: 480, borderRadius: 18, background, color, padding: "48px 56px" }}>
+          <div style={{ fontSize: 60 }}>{test}</div>
+          <div style={{ height: 3, background: line, opacity: 0.35, margin: "34px 0" }} />
+          <div style={{ fontFamily: DISPLAY, fontWeight: 760, fontSize: 84, lineHeight: 1.02, letterSpacing: "-0.02em" }}>{dx}</div>
+        </div>
+      ))}
+    </Phase>
   </Page>
 );
 
@@ -186,6 +263,20 @@ export const Denture: React.FC = () => (
         <span style={{ fontFamily: DISPLAY, fontWeight: 780, fontSize: 84, color: C.blood, letterSpacing: "-0.03em" }}>70%</span> of complete denture wearers
       </Cue>
     </div>
+    <Phase from="n2" to="t1">
+      <div style={{ position: "absolute", left: 96, top: 390, width: 700, display: "flex", flexDirection: "column", gap: 34 }}>
+        <Title size={84}>The denture works like a lid</Title>
+        <Fact at="n2" size={50}>
+          It traps <K>dead cells</K>
+        </Fact>
+        <Fact at="n2" size={50}>
+          <K>Saliva</K> cannot wash the yeast away
+        </Fact>
+      </div>
+      <div style={{ position: "absolute", right: 96, top: 360 }}>
+        <DentureLid at="n2" width={920} />
+      </div>
+    </Phase>
     <div style={{ position: "absolute", left: 96, right: 96, top: 340, display: "flex", justifyContent: "space-between" }}>
       <Cue at="t1" style={{ width: 540 }}>
         <Palate type={1} />
@@ -214,49 +305,77 @@ export const Denture: React.FC = () => (
 
 export const Cheilitis: React.FC = () => (
   <Page family={1} done={0.46}>
-    <Lesion
-      title="Angular cheilitis"
-      photo={
-        <Photo
-          name="cheilitis"
-          width={860}
-          height={436}
-          caption="Bilateral angular cheilitis"
-          rings={[
-            { at: "h", x: 19.5, y: 65, rx: 9, ry: 18 },
-            { at: "h", x: 88, y: 55, rx: 9, ry: 18 },
-          ]}
-        />
-      }
-    >
-      <Fact at="h">Infected fissures at the corners of the mouth</Fact>
-      <Fact at="a">
-        Two organisms
-        <br />
-        <K>
-          <i>Candida albicans</i>
-        </K>{" "}
-        and{" "}
-        <K>
-          <i>Staphylococcus aureus</i>
-        </K>
-      </Fact>
-      <Fact at="b">
-        Three associations
-        <br />
-        <K>Vitamin B12</K> deficiency, <K>iron</K> deficiency, loss of <K>vertical dimension</K>
-      </Fact>
-      <Fact at="b" how="note" size={36} style={{ color: C.soft }}>
-        30% of denture stomatitis patients also have it
-      </Fact>
-    </Lesion>
+    <Phase from="c" to="end!">
+      <div style={{ position: "absolute", left: 96, top: 172, width: 780, display: "flex", flexDirection: "column", gap: 40 }}>
+        <Title size={92}>Loss of vertical dimension</Title>
+        <Fact at="c" size={52}>
+          The bite collapses, so the <K>corners fold</K>
+        </Fact>
+        <Fact at="c" size={52}>
+          A fold stays <K>moist</K>, and that is where infection settles
+        </Fact>
+      </div>
+      <div style={{ position: "absolute", right: 96, top: 210 }}>
+        <BiteCollapse at="c" width={900} />
+      </div>
+    </Phase>
+    <Phase from="start" to="c">
+      <Lesion
+        title="Angular cheilitis"
+        photo={
+          <Photo
+            name="cheilitis"
+            width={860}
+            height={436}
+            caption="Bilateral angular cheilitis"
+            rings={[
+              { at: "h", x: 19.5, y: 65, rx: 9, ry: 18 },
+              { at: "h", x: 88, y: 55, rx: 9, ry: 18 },
+            ]}
+          />
+        }
+      >
+        <Fact at="h">Infected fissures at the corners of the mouth</Fact>
+        <Fact at="a">
+          Two organisms
+          <br />
+          <K>
+            <i>Candida albicans</i>
+          </K>{" "}
+          and{" "}
+          <K>
+            <i>Staphylococcus aureus</i>
+          </K>
+        </Fact>
+        <Fact at="b">
+          Three associations
+          <br />
+          <K>Vitamin B12</K> deficiency, <K>iron</K> deficiency, loss of <K>vertical dimension</K>
+        </Fact>
+        <Fact at="b" how="note" size={36} style={{ color: C.soft }}>
+          30% of denture stomatitis patients also have it
+        </Fact>
+      </Lesion>
+    </Phase>
   </Page>
 );
 
 export const Mrg: React.FC = () => (
   <Page family={1} done={0.54}>
     <Lesion title="Median rhomboid glossitis" photo={<Photo name="mrg" width={820} height={740} rings={[{ at: "h", x: 45, y: 25, rx: 21, ry: 22 }]} />}>
-      <Ident items={[["Colour", <><Swatch kind="red" />Red</>], ["Shape", "Oval"], ["Cancer risk", "Not increased"]]} />
+      <Ident
+        items={[
+          [
+            "Colour",
+            <>
+              <Swatch kind="red" />
+              Red
+            </>,
+          ],
+          ["Shape", "Oval"],
+          ["Cancer risk", "Not increased"],
+        ]}
+      />
       <Fact at="h">
         Center of the <K>posterior dorsum</K> of the tongue
       </Fact>
@@ -277,10 +396,13 @@ export const HivCmc: React.FC = () => (
   <Page family={1} done={0.62}>
     <Phase from="start" to="a">
       <div style={{ position: "absolute", left: 96, top: 260 }}>
-        <div style={{ fontFamily: DISPLAY, fontWeight: 780, fontSize: 380, lineHeight: 0.85, letterSpacing: "-0.05em", color: C.blood }}>90%+</div>
+        <div style={{ fontFamily: DISPLAY, fontWeight: 780, fontSize: 330, lineHeight: 0.85, letterSpacing: "-0.05em", color: C.blood }}>90%+</div>
         <Cue at="h" style={{ fontSize: 60, marginTop: 60 }}>
           of AIDS patients have had oral candidiasis
         </Cue>
+        <Fact at="h2" size={52} style={{ marginTop: 34 }}>
+          It can be a <K>warning sign</K> that AIDS is developing
+        </Fact>
       </div>
     </Phase>
     <Phase from="a" to="end!">
@@ -303,7 +425,7 @@ export const HivCmc: React.FC = () => (
 );
 
 const Row: React.FC<{ at: string; left: React.ReactNode; right: React.ReactNode; leftWidth?: number }> = ({ at, left, right, leftWidth = 640 }) => (
-  <Cue at={at} style={{ display: "flex", alignItems: "center", gap: 48, borderTop: `2px solid ${C.line}`, minHeight: 146, padding: "14px 0" }}>
+  <Cue at={at} style={{ display: "flex", alignItems: "center", gap: 48, borderTop: `2px solid ${C.line}`, minHeight: 132, padding: "8px 0" }}>
     <div style={{ width: leftWidth, fontSize: 52, fontWeight: 750, lineHeight: 1.1 }}>{left}</div>
     <div style={{ flex: 1, fontSize: 48, lineHeight: 1.2 }}>{right}</div>
   </Cue>
@@ -312,16 +434,53 @@ const Row: React.FC<{ at: string; left: React.ReactNode; right: React.ReactNode;
 export const CandidaDx: React.FC = () => (
   <Page family={1} done={0.7}>
     <div style={{ position: "absolute", left: 96, top: 172, right: 96 }}>
-      <Title at="h">Diagnosing candidiasis</Title>
-      <div style={{ marginTop: 44 }}>
-        <Row at="a" left="Smear" right={<>Shows <K>hyphae</K>: usually a sign of infection</>} />
-        <Row at="b" left="Sabouraud agar" right={<><K>Grows</K> the yeast</>} />
-        <Row at="c" left="Pagano-Levin agar" right={<>Tells the <K>species</K> apart</>} />
-        <Row at="d" left="Biopsy with PAS stain" right={<>For chronic plaque-type: finds the fungus and <K>dysplasia</K></>} />
+      <Title at="h" size={92}>
+        Diagnosing candidiasis
+      </Title>
+      <div style={{ marginTop: 30 }}>
+        <Row
+          at="a"
+          left="Smear"
+          right={
+            <>
+              Shows <K>hyphae</K>: usually a sign of infection
+            </>
+          }
+        />
+        <Row
+          at="b"
+          left="Sabouraud agar"
+          right={
+            <>
+              <K>Grows</K> the yeast
+            </>
+          }
+        />
+        <Row
+          at="c"
+          left="Pagano-Levin agar"
+          right={
+            <>
+              Tells the <K>species</K> apart
+            </>
+          }
+        />
+        <Row
+          at="d"
+          left="Biopsy with PAS stain"
+          right={
+            <>
+              For chronic plaque-type: finds the fungus and <K>dysplasia</K>
+            </>
+          }
+        />
       </div>
-      <Cue at="d" style={{ fontSize: 36, color: C.soft, marginTop: 14 }}>
+      <Cue at="d" style={{ fontSize: 36, color: C.soft, marginTop: 8 }}>
         Up to 500 CFU/mL can be normal. Infection may exceed 10,000 CFU/mL
       </Cue>
+      <Tip at="e" style={{ marginTop: 18, fontSize: 44 }}>
+        <b>Sabouraud</b> grows it. <b>Pagano-Levin</b> names it.
+      </Tip>
     </div>
   </Page>
 );
@@ -332,11 +491,51 @@ export const CandidaTx: React.FC = () => (
       <div style={{ position: "absolute", left: 96, top: 172, right: 96 }}>
         <Title at="h">Treating candidiasis</Title>
         <div style={{ marginTop: 44 }}>
-          <Row at="h" left="First, always" right={<>Remove the <K>predisposing factor</K></>} />
-          <Row at="a" left="Dentures" right={<>Clean them, and leave them <K>out at night</K></>} />
-          <Row at="b" left="First-choice drugs" right={<>Polyenes: <K>nystatin</K>, <K>amphotericin B</K></>} />
-          <Row at="c" left="Angular cheilitis" right={<>Topical <K>miconazole</K></>} />
-          <Row at="d" left="Type III denture stomatitis" right={<>May need <K>surgical excision</K></>} />
+          <Row
+            at="h"
+            left="First, always"
+            right={
+              <>
+                Remove the <K>predisposing factor</K>
+              </>
+            }
+          />
+          <Row
+            at="a"
+            left="Dentures"
+            right={
+              <>
+                Clean them, and leave them <K>out at night</K>
+              </>
+            }
+          />
+          <Row
+            at="b"
+            left="First-choice drugs"
+            right={
+              <>
+                Polyenes: <K>nystatin</K>, <K>amphotericin B</K>
+              </>
+            }
+          />
+          <Row
+            at="c"
+            left="Angular cheilitis"
+            right={
+              <>
+                Topical <K>miconazole</K>
+              </>
+            }
+          />
+          <Row
+            at="d"
+            left="Type III denture stomatitis"
+            right={
+              <>
+                May need <K>surgical excision</K>
+              </>
+            }
+          />
         </div>
       </div>
     </Phase>
@@ -361,9 +560,29 @@ export const Ohl: React.FC = () => (
   <Page family={1} done={0.92}>
     <Lesion
       title="Oral hairy leukoplakia"
-      photo={<Photo name="ohl" width={860} height={640} caption="Lateral border of the tongue" rings={[{ at: "a", x: 57, y: 50, rx: 25, ry: 17, rotate: 18, label: "Vertical corrugations", labelX: 6, labelY: 6 }]} />}
+      photo={
+        <Photo
+          name="ohl"
+          width={860}
+          height={640}
+          caption="Lateral border of the tongue"
+          rings={[{ at: "a", x: 57, y: 50, rx: 25, ry: 17, rotate: 18, label: "Vertical corrugations", labelX: 6, labelY: 6 }]}
+        />
+      }
     >
-      <Ident items={[["Colour", <><Swatch kind="white" />White</>], ["Site", "Lateral tongue"], ["Cancer risk", "Not increased"]]} />
+      <Ident
+        items={[
+          [
+            "Colour",
+            <>
+              <Swatch kind="white" />
+              White
+            </>,
+          ],
+          ["Site", "Lateral tongue"],
+          ["Cancer risk", "Not increased"],
+        ]}
+      />
       <Fact at="h">
         <K>Epstein-Barr virus</K> and <K>low CD4</K> count
       </Fact>
@@ -409,4 +628,3 @@ export const Quiz1: React.FC = () => (
     ]}
   />
 );
-

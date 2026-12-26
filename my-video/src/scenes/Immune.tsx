@@ -1,7 +1,7 @@
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { Epithelium } from "../kit/Epithelium";
-import { Cue, Phase } from "../kit/motion";
+import { Cue, Phase, useProgress } from "../kit/motion";
 import { Fact, Ident, K, Lesion, Page, Photo, Swatch, Tip, Title } from "../kit/parts";
 import { Quiz } from "../kit/Quiz";
 import { C, DISPLAY } from "../theme";
@@ -75,29 +75,75 @@ const Form: React.FC<{ at: string; name: string; label: string; note?: string; n
 export const OlpForms: React.FC = () => (
   <Page family={3} done={0.24}>
     <Phase from="start" to="k">
-      <Photo name="olp-b011" width={1100} height={740} position="50% 30%" style={{ position: "absolute", right: 96, top: 172 }} rings={[{ at: "h", x: 38, y: 60, rx: 25, ry: 34, label: "Wickham’s striae", labelX: 62, labelY: 84 }]} />
+      <Photo
+        name="olp-b011"
+        width={1100}
+        height={740}
+        position="50% 30%"
+        style={{ position: "absolute", right: 96, top: 172 }}
+        rings={[{ at: "h", x: 38, y: 60, rx: 25, ry: 34, label: "Wickham’s striae", labelX: 62, labelY: 84 }]}
+      />
       <div style={{ position: "absolute", left: 96, top: 240, width: 540 }}>
-        <Title at="h" size={100}>Bilateral and symmetric</Title>
+        <Title at="h" size={100}>
+          Bilateral and symmetric
+        </Title>
         <Fact at="h" size={50} style={{ marginTop: 40 }}>
           White lines in a network: <K>Wickham’s striae</K>
         </Fact>
       </div>
     </Phase>
-    <Phase from="k" to="end!">
-      <div style={{ position: "absolute", left: 96, right: 96, top: 156 }}>
-        <Title size={76}>Six forms of oral lichen planus</Title>
-        <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", rowGap: 22, marginTop: 36 }}>
-          <Form at="k1" name="olp-b011" label="Reticular" note="no symptoms" noteAt="a" position="50% 45%" />
-          <Form at="k2" name="olp-b010" label="Papular" note="no symptoms" noteAt="a" position="30% 50%" />
-          <Form at="k3" name="olp-plaque" label="Plaque-like" note="no symptoms" noteAt="a" position="50% 60%" />
-          <Form at="k4" name="olp-erythematous" label="Erythematous" note="gingiva" position="50% 35%" />
-          <Form at="k5" name="olp-ulcerative" label="Ulcerative" note="most disabling" noteAt="b" position="50% 40%" />
-          <Form at="k6" name="" label="Bullous" note="very unusual" noteAt="c" />
-        </div>
+    <Phase from="e" to="a">
+      <div style={{ position: "absolute", left: 96, top: 172 }}>
+        <Title size={96}>Why so many forms?</Title>
       </div>
+      <TwoStrengths />
+    </Phase>
+    <Phase from="k" to="e">
+      <SixForms />
+    </Phase>
+    <Phase from="a" to="end!">
+      <SixForms />
     </Phase>
   </Page>
 );
+
+const SixForms: React.FC = () => (
+  <div style={{ position: "absolute", left: 96, right: 96, top: 156 }}>
+    <Title size={76}>Six forms of oral lichen planus</Title>
+    <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", rowGap: 22, marginTop: 36 }}>
+      <Form at="k1" name="olp-b011" label="Reticular" note="no symptoms" noteAt="a" position="50% 45%" />
+      <Form at="k2" name="olp-b010" label="Papular" note="no symptoms" noteAt="a" position="30% 50%" />
+      <Form at="k3" name="olp-plaque" label="Plaque-like" note="no symptoms" noteAt="a" position="50% 60%" />
+      <Form at="k4" name="olp-erythematous" label="Erythematous" note="gingiva" position="50% 35%" />
+      <Form at="k5" name="olp-ulcerative" label="Ulcerative" note="most disabling" noteAt="b" position="50% 40%" />
+      <Form at="k6" name="" label="Bullous" note="very unusual" noteAt="c" />
+    </div>
+  </div>
+);
+
+/** The same disease at two strengths. */
+const TwoStrengths: React.FC = () => {
+  const mild = useProgress("e1", 50);
+  const strong = useProgress("e2", 60);
+  return (
+    <>
+      <Cue at="e1" style={{ position: "absolute", left: 96, top: 330, width: 840 }}>
+        <Epithelium keratin={mild} infiltrate={0.25} style={{ width: 840, height: 440 }} />
+        <div style={{ fontSize: 54, fontWeight: 750, marginTop: 24 }}>Mild inflammation</div>
+        <div style={{ fontSize: 46 }}>
+          Extra keratin: <K>white</K>
+        </div>
+      </Cue>
+      <Cue at="e2" style={{ position: "absolute", right: 96, top: 330, width: 840 }}>
+        <Epithelium erosion={strong} infiltrate={0.3 + 0.7 * strong} basalDamage={strong} style={{ width: 840, height: 440 }} />
+        <div style={{ fontSize: 54, fontWeight: 750, marginTop: 24 }}>Strong inflammation</div>
+        <div style={{ fontSize: 46 }}>
+          Epithelium destroyed: <K>red, or an ulcer</K>
+        </div>
+      </Cue>
+    </>
+  );
+};
 
 export const OlpSkin: React.FC = () => (
   <Page family={3} done={0.32}>
@@ -123,7 +169,13 @@ export const OlpDx: React.FC = () => (
           A clinical diagnosis needs <K>striae or papules</K>
         </Fact>
         <Fact at="a" size={50}>
-          Only red gingiva? <K>Biopsy</K>, as far as possible from the <K>gingival pocket</K>
+          Only red gingiva, no striae?
+        </Fact>
+        <Fact at="a2" size={50}>
+          Take a <K>biopsy</K>
+        </Fact>
+        <Fact at="a3" size={50}>
+          As far as possible from the <K>gingival pocket</K>, which has its own inflammation
         </Fact>
       </Lesion>
     </Phase>
@@ -186,15 +238,36 @@ export const OlpTx: React.FC = () => (
 
 export const Lichenoid: React.FC = () => (
   <Page family={3} done={0.68}>
-    <Phase from="start" to="b">
+    <Phase from="start" to="a">
+      <div style={{ position: "absolute", left: 96, right: 96, top: 172 }}>
+        <Title at="h">Three that copy lichen planus</Title>
+        <Fact at="h" size={52} style={{ marginTop: 36 }}>
+          They look the same, even under the microscope
+        </Fact>
+        <Tip at="h2" style={{ marginTop: 44, fontSize: 52 }}>
+          <b>Ask the patient.</b> The history gives the answer
+        </Tip>
+        <div style={{ display: "flex", gap: 40, marginTop: 56 }}>
+          {[
+            ["Contact reaction", "What does it touch?"],
+            ["Drug eruption", "Which drugs?"],
+            ["Graft versus host", "A transplant?"],
+          ].map(([name, ask]) => (
+            <Cue key={name} at="h2" style={{ flex: 1, borderTop: `3px solid ${C.ink}`, paddingTop: 24 }}>
+              <div style={{ fontSize: 52, fontWeight: 750 }}>{name}</div>
+              <div style={{ fontSize: 46, color: C.blood, marginTop: 8 }}>{ask}</div>
+            </Cue>
+          ))}
+        </div>
+      </div>
+    </Phase>
+    <Phase from="a" to="b">
       <Lesion
         title="Lichenoid contact reaction"
+        at="a"
         photo={<Photo name="lcr" width={660} height={800} position="50% 50%" rings={[{ at: "a2", x: 24, y: 40, rx: 20, ry: 27, label: "Where the filling touches", labelX: 6, labelY: 4 }]} />}
         textWidth={960}
       >
-        <Fact at="h" how="note" size={40} style={{ color: C.soft }}>
-          Looks like lichen planus, even in histology. The history tells them apart
-        </Fact>
         <Fact at="a" size={48}>
           <K>Delayed hypersensitivity</K>, mostly to <K>amalgam</K>
         </Fact>
@@ -236,8 +309,29 @@ export const Lichenoid: React.FC = () => (
 export const Lupus: React.FC = () => (
   <Page family={3} done={0.88}>
     <Phase from="start" to="e">
-      <Lesion title="Lupus" titleSize={130} photo={<Photo name="dle" width={800} height={770} rings={[{ at: "b", x: 47, y: 82, rx: 28, ry: 10, rotate: -12, label: "Brush border", labelX: 52, labelY: 90 }]} />} textWidth={860}>
-        <Ident items={[["Colour", <><Swatch kind="both" />Red and white</>], ["Side", <Cue at="c" how="note">Asymmetric</Cue>]]} />
+      <Lesion
+        title="Lupus"
+        titleSize={130}
+        photo={<Photo name="dle" width={800} height={770} rings={[{ at: "b", x: 47, y: 82, rx: 28, ry: 10, rotate: -12, label: "Brush border", labelX: 52, labelY: 90 }]} />}
+        textWidth={860}
+      >
+        <Ident
+          items={[
+            [
+              "Colour",
+              <>
+                <Swatch kind="both" />
+                Red and white
+              </>,
+            ],
+            [
+              "Side",
+              <Cue at="c" how="note">
+                Asymmetric
+              </Cue>,
+            ],
+          ]}
+        />
         <Fact at="a" size={48}>
           Women of <K>reproductive age</K>
         </Fact>

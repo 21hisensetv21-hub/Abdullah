@@ -33,6 +33,8 @@ export const SCENES: [string, React.FC][] = [
   ["pmdtx", Malignant.PmdTx],
   ["osf", Malignant.Osf],
   ["quiz2", Malignant.Quiz2],
+  ["recap1", Basics.Recap1],
+  ["intro2", Basics.Intro2],
   ["olpcause", Immune.OlpCause],
   ["olpforms", Immune.OlpForms],
   ["olpskin", Immune.OlpSkin],
@@ -64,23 +66,31 @@ const Scene: React.FC<{ id: string; Visual: React.FC }> = ({ id, Visual }) => (
   </SceneProvider>
 );
 
-const FullVideo: React.FC = () => (
-  <Series>
-    {SCENES.map(([id, Visual]) => (
-      <Series.Sequence key={id} name={id} durationInFrames={sceneFrames(id)}>
-        <Scene id={id} Visual={Visual} />
-      </Series.Sequence>
-    ))}
-  </Series>
-);
+const PART_2 = SCENES.findIndex(([id]) => id === "intro2");
+const PARTS = [SCENES.slice(0, PART_2), SCENES.slice(PART_2)].map((scenes, i) => ({
+  id: `RedAndWhiteLesions-Part${i + 1}`,
+  frames: scenes.reduce((sum, [id]) => sum + sceneFrames(id), 0),
+  Video: () => (
+    <>
+      <Series>
+        {scenes.map(([id, Visual]) => (
+          <Series.Sequence key={id} name={id} durationInFrames={sceneFrames(id)}>
+            <Scene id={id} Visual={Visual} />
+          </Series.Sequence>
+        ))}
+      </Series>
+      <Audio src={staticFile(`music/part-${i + 1}.mp3`)} name="Music" />
+    </>
+  ),
+}));
 
 const PREVIEWS = SCENES.map(([id, Visual]) => ({ id, Preview: () => <Scene id={id} Visual={Visual} /> }));
 
-const total = SCENES.reduce((sum, [id]) => sum + sceneFrames(id), 0);
-
 export const RemotionRoot: React.FC = () => (
   <>
-    <Composition id="RedAndWhiteLesions" component={FullVideo} durationInFrames={total} fps={FPS} width={1920} height={1080} />
+    {PARTS.map(({ id, frames, Video }) => (
+      <Composition key={id} id={id} component={Video} durationInFrames={frames} fps={FPS} width={1920} height={1080} />
+    ))}
     <Folder name="Scenes">
       {PREVIEWS.map(({ id, Preview }) => (
         <Composition key={id} id={`scene-${id}`} component={Preview} durationInFrames={sceneFrames(id)} fps={FPS} width={1920} height={1080} />

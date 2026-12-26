@@ -1,1945 +1,1389 @@
 {
  "intro": {
-  "hash": "64114669d98f",
-  "seconds": 14.018,
+  "hash": "mock",
+  "seconds": 22.583,
   "cues": {
-   "t": 0.414,
-   "a": 5.395,
-   "b": 7.345,
-   "c": 9.845
+   "t": 0.45,
+   "a": 3.783,
+   "b": 11.1,
+   "c": 18.183
   },
   "captions": [
    {
-    "text": "Red and white lesions of the oral mucosa.",
-    "start": 0.414,
-    "end": 2.964
+    "text": "Red and white lesions of the oral mucosa. This is part one. We'll cover the first two families: infections, and the potentially malignant disorders.",
+    "start": 0.45,
+    "end": 10.450000000000001
    },
    {
-    "text": "Three lectures, in one revision video.",
-    "start": 2.964,
-    "end": 5.069
-   },
-   {
-    "text": "We'll take the seven families in order, focus on the facts that suit exam questions, and stop for ten practice questions.",
-    "start": 5.395,
-    "end": 12.195
-   },
-   {
-    "text": "Pause if you need more time.",
-    "start": 12.195,
-    "end": 13.468
+    "text": "I'll explain why each thing happens, because a reason is much easier to remember than a list. And we'll stop for five practice questions. Let's go!",
+    "start": 11.1,
+    "end": 21.933333333333334
    }
   ]
  },
  "layers": {
-  "hash": "c058e1d62dac",
-  "seconds": 25.82,
+  "hash": "mock",
+  "seconds": 46.616,
   "cues": {
-   "h": 0.432,
-   "basale": 5.632,
-   "spinosum": 6.732,
-   "granulosum": 7.507,
-   "corneum": 8.282,
-   "w": 9.106,
-   "w1": 11.756,
-   "w2": 14.556,
-   "w3": 17.506,
-   "w4": 20.256,
-   "w5": 22.306
+   "h": 0.45,
+   "h2": 6.283,
+   "h3": 9.2,
+   "basale": 15.683,
+   "spinosum": 16.517,
+   "granulosum": 16.933,
+   "corneum": 17.35,
+   "w": 18.833,
+   "w1": 27.816,
+   "w2": 30.316,
+   "w3": 32.816,
+   "w4": 36.383,
+   "w5": 40.133
   },
   "captions": [
    {
-    "text": "First, why does a lesion look white, or red?",
-    "start": 0.432,
-    "end": 2.832
+    "text": "Let's start with one simple question. Why does a lesion look white, or red? Think of the epithelium as a curtain, hanging in front of blood vessels.",
+    "start": 0.45,
+    "end": 11.700000000000001
    },
    {
-    "text": "Start with the epithelium, from deep to superficial.",
-    "start": 2.832,
-    "end": 5.632
+    "text": "It has four layers. From deep to superficial: stratum basale, spinosum, granulosum, and corneum.",
+    "start": 12.35,
+    "end": 18.183333333333334
    },
    {
-    "text": "Stratum basale, spinosum, granulosum, corneum.",
-    "start": 5.632,
-    "end": 8.78
+    "text": "Make that curtain thicker, and less red shows through. So the lesion looks white. That can happen in five ways.",
+    "start": 18.833,
+    "end": 27.166333333333334
    },
    {
-    "text": "It looks white when something hides the blood underneath.",
-    "start": 9.106,
-    "end": 11.396
+    "text": "Extra keratin on top, called hyperkeratosis. A thicker stratum spinosum, called acanthosis. Fluid inside the epithelium, as in leukoedema.",
+    "start": 27.816,
+    "end": 35.73266666666667
    },
    {
-    "text": "More keratin on top: hyperkeratosis.",
-    "start": 11.756,
-    "end": 14.556
-   },
-   {
-    "text": "A thicker stratum spinosum: acanthosis.",
-    "start": 14.556,
-    "end": 17.506
-   },
-   {
-    "text": "Fluid inside the epithelium: leukoedema.",
-    "start": 17.506,
-    "end": 20.256
-   },
-   {
-    "text": "Microbes forming a pseudomembrane.",
-    "start": 20.256,
-    "end": 22.306
-   },
-   {
-    "text": "Or fibrosis under the epithelium, with fewer blood vessels.",
-    "start": 22.306,
-    "end": 25.27
+    "text": "Microbes can also cover the surface with a pseudomembrane. And fibrosis under the epithelium leaves fewer blood vessels, so the tissue looks pale.",
+    "start": 36.383,
+    "end": 45.96633333333334
    }
   ]
  },
  "whyred": {
-  "hash": "76ed5514da02",
-  "seconds": 11.751,
+  "hash": "mock",
+  "seconds": 31.567,
   "cues": {
-   "h": 0.377,
-   "r1": 2.386,
-   "r2": 4.261,
-   "r3": 6.036,
-   "r4": 8.111
+   "h": 0.45,
+   "r1": 7.35,
+   "r2": 10.267,
+   "r3": 13.183,
+   "r4": 18.417,
+   "r5": 24.25
   },
   "captions": [
    {
-    "text": "It looks red when the blood shows through.",
-    "start": 0.377,
-    "end": 2.03
+    "text": "Red is the opposite. Now the curtain is thin, or there's more blood behind it.",
+    "start": 0.45,
+    "end": 6.7
    },
    {
-    "text": "Thin epithelium: atrophy.",
-    "start": 2.386,
-    "end": 4.261
+    "text": "The epithelium can be thin. That's atrophy. The surface can be lost. That's erosion. There can be more vessels, or wider vessels, as in inflammation.",
+    "start": 7.35,
+    "end": 17.766666666666666
    },
    {
-    "text": "A lost surface: erosion.",
-    "start": 4.261,
-    "end": 6.036
-   },
-   {
-    "text": "More vessels, or wider vessels.",
-    "start": 6.036,
-    "end": 8.111
-   },
-   {
-    "text": "And less keratin with cells multiplying, which can mean malignancy.",
-    "start": 8.111,
-    "end": 11.201
+    "text": "And here's the dangerous one. When cells multiply fast, they may make less keratin. So a red patch can be a sign of malignancy. That's why we never ignore red!",
+    "start": 18.417,
+    "end": 30.917000000000005
    }
   ]
  },
  "map": {
-  "hash": "a133ef8b31ac",
-  "seconds": 16.934,
+  "hash": "mock",
+  "seconds": 17.167,
   "cues": {
-   "h": 0.398,
-   "f1": 3.548,
-   "f2": 4.498,
-   "f3": 6.548,
-   "f4": 8.348,
-   "f5": 9.723,
-   "f6": 11.048,
-   "f7": 12.273,
-   "end": 14.205
+   "h": 0.45,
+   "f1": 3.783,
+   "f2": 4.2,
+   "f3": 5.45,
+   "f4": 6.283,
+   "f5": 7.767,
+   "f6": 8.6,
+   "f7": 9.434,
+   "end": 12.35
   },
   "captions": [
    {
-    "text": "The lectures sort every lesion into seven families.",
-    "start": 0.398,
-    "end": 3.548
+    "text": "The lectures sort every lesion into seven families. Infections. Potentially malignant disorders. Immunopathologic diseases. Allergic reactions.",
+    "start": 0.45,
+    "end": 7.116666666666666
    },
    {
-    "text": "Infections.",
-    "start": 3.548,
-    "end": 4.498
-   },
-   {
-    "text": "Potentially malignant disorders.",
-    "start": 4.498,
-    "end": 6.548
-   },
-   {
-    "text": "Immunopathologic diseases.",
-    "start": 6.548,
-    "end": 8.348
-   },
-   {
-    "text": "Allergic reactions.",
-    "start": 8.348,
-    "end": 9.723
-   },
-   {
-    "text": "Toxic reactions.",
-    "start": 9.723,
-    "end": 11.048
-   },
-   {
-    "text": "Mechanical trauma.",
-    "start": 11.048,
-    "end": 12.273
-   },
-   {
-    "text": "And other red and white lesions.",
-    "start": 12.273,
-    "end": 13.84
-   },
-   {
-    "text": "Learn who belongs where.",
-    "start": 14.205,
-    "end": 15.43
-   },
-   {
-    "text": "It's an easy mark.",
-    "start": 15.43,
-    "end": 16.384
+    "text": "Toxic reactions. Mechanical trauma. And finally, other red and white lesions. Learn who belongs to which family. It's an easy mark!",
+    "start": 7.767,
+    "end": 16.517000000000003
    }
   ]
  },
  "candida": {
-  "hash": "b17ce9b41f47",
-  "seconds": 38.947,
+  "hash": "mock",
+  "seconds": 62.083,
   "cues": {
-   "h": 0.407,
-   "a": 7.2,
-   "b1": 12.125,
-   "b2": 13.0,
-   "b3": 13.85,
-   "c": 15.001,
-   "l": 20.147,
-   "g": 25.472,
-   "p": 31.188,
-   "s": 34.513
+   "h": 0.45,
+   "a": 8.6,
+   "b1": 18.833,
+   "b2": 20.083,
+   "b3": 21.333,
+   "c": 23.65,
+   "l": 34.3,
+   "g": 43.7,
+   "p": 51.85,
+   "s": 56.433
   },
   "captions": [
    {
-    "text": "Family one: infections.",
-    "start": 0.407,
-    "end": 2.532
+    "text": "Family one: infections. And the star is oral candidiasis, the most prevalent opportunistic infection of the oral mucosa.",
+    "start": 0.45,
+    "end": 7.95
    },
    {
-    "text": "Oral candidiasis is the most prevalent opportunistic infection of the oral mucosa.",
-    "start": 2.532,
-    "end": 6.834
+    "text": "Candida albicans normally lives in the mouth. It's a weak pathogen, so a healthy body handles it easily. It needs a weak host.",
+    "start": 8.6,
+    "end": 18.183333333333334
    },
    {
-    "text": "Candida albicans is a normal commensal of the mouth.",
-    "start": 7.2,
-    "end": 10.275
+    "text": "The very young, the very old, and the very sick.",
+    "start": 18.833,
+    "end": 22.999666666666666
    },
    {
-    "text": "It's a weak pathogen, so it affects the very young, the very old, and the very sick.",
-    "start": 10.275,
-    "end": 14.64
+    "text": "How does it invade? First, it has to stick. That's adhesion. Then it makes enzymes called lipases, which help it get into the cells.",
+    "start": 23.65,
+    "end": 33.65
    },
    {
-    "text": "To invade, it must first adhere to the epithelium.",
-    "start": 15.001,
-    "end": 17.951
+    "text": "What gives it a chance? Locally, think of anything that changes the mouth. Dentures, smoking, steroid inhalers, and a dry mouth.",
+    "start": 34.3,
+    "end": 43.05
    },
    {
-    "text": "Then its lipases help it get inside.",
-    "start": 17.951,
-    "end": 19.79
+    "text": "Generally, think of anything that weakens the body, or its normal flora. Immunosuppression, chemotherapy, diabetes, and systemic antibiotics.",
+    "start": 43.7,
+    "end": 51.2
    },
    {
-    "text": "Local risk factors include dentures, smoking, steroid inhalers, and poor saliva.",
-    "start": 20.147,
-    "end": 25.472
-   },
-   {
-    "text": "General factors include immunosuppression, chemotherapy, diabetes, and systemic antibiotics.",
-    "start": 25.472,
-    "end": 30.85
-   },
-   {
-    "text": "Primary candidiasis stays in and around the mouth.",
-    "start": 31.188,
-    "end": 34.513
-   },
-   {
-    "text": "Secondary candidiasis comes with systemic mucocutaneous disease.",
-    "start": 34.513,
-    "end": 38.397
+    "text": "One more definition. Primary candidiasis stays in and around the mouth. Secondary candidiasis comes with disease of the skin, and other mucous membranes.",
+    "start": 51.85,
+    "end": 61.43333333333334
    }
   ]
  },
  "thrush": {
-  "hash": "e084bf60e694",
-  "seconds": 9.563,
+  "hash": "mock",
+  "seconds": 43.882,
   "cues": {
-   "h": 0.436,
-   "a": 4.536,
-   "b": 6.361
+   "h": 0.45,
+   "m": 10.683,
+   "a": 14.433,
+   "w": 19.85,
+   "n": 24.666,
+   "n1": 26.333,
+   "n2": 29.249,
+   "n3": 30.083,
+   "b1": 34.066,
+   "b2": 38.232,
+   "b3": 41.149
   },
   "captions": [
    {
-    "text": "Pseudomembranous candidiasis, or thrush, is the classic acute form.",
-    "start": 0.436,
-    "end": 4.536
+    "text": "Let's start with the famous one. Thrush. Its full name is pseudomembranous candidiasis, and that long name actually tells you what you'll see.",
+    "start": 0.45,
+    "end": 10.033333333333333
    },
    {
-    "text": "White plaques, loosely attached, in patients taking antibiotics or immunosuppressants.",
-    "start": 4.536,
-    "end": 9.013
+    "text": "Pseudo means false. So this is a false membrane. It's just dead cells, fungus, and neutrophils, sitting on top of the mucosa. It's only loosely attached, so you can wipe it away.",
+    "start": 10.683,
+    "end": 24.016333333333336
+   },
+   {
+    "text": "Now, who gets it? Remember, Candida already lives in the mouth. Bacteria, and the immune system, keep it under control.",
+    "start": 24.666,
+    "end": 32.99933333333333
+   },
+   {
+    "text": "But give the patient antibiotics, and many of those bacteria die. Give immunosuppressants, and the defence is weak. Either way, Candida takes over!",
+    "start": 33.649,
+    "end": 43.23233333333333
    }
   ]
  },
  "erythematous": {
-  "hash": "dd16a64445d0",
-  "seconds": 12.266,
+  "hash": "mock",
+  "seconds": 55.366,
   "cues": {
-   "h": 0.4,
-   "a": 2.7,
-   "b": 4.675,
-   "c": 6.95,
-   "d": 9.575
+   "h": 0.45,
+   "a": 8.183,
+   "b": 14.016,
+   "c": 26.75,
+   "c3": 36.15,
+   "d": 43.233,
+   "e": 50.133
   },
   "captions": [
    {
-    "text": "Erythematous candidiasis is red.",
-    "start": 0.4,
-    "end": 2.7
+    "text": "The next form looks completely different. This time, there's no white. It's just red. That's erythematous candidiasis.",
+    "start": 0.45,
+    "end": 7.533333333333334
    },
    {
-    "text": "Look at the palate and the dorsum of the tongue, in patients using steroid inhalers.",
-    "start": 2.7,
-    "end": 6.95
+    "text": "You'll usually find it on the palate, or on the top of the tongue. And in the exam, watch for a patient who uses a steroid inhaler. Why? Because some of that steroid lands on the mucosa, and weakens the defence right there.",
+    "start": 8.183,
+    "end": 26.099666666666668
    },
    {
-    "text": "Here's the trap.",
-    "start": 6.95,
-    "end": 7.95
+    "text": "Now, here's the trap. Erythroplakia is red too, and that one can be cancer! So, how do you tell them apart?",
+    "start": 26.75,
+    "end": 35.5
    },
    {
-    "text": "Its border is diffuse.",
-    "start": 7.95,
-    "end": 9.575
+    "text": "Look at the edge. In candidiasis, the border is diffuse. It fades slowly into the normal tissue. In erythroplakia, the border is usually sharp, as if someone drew a line around it.",
+    "start": 36.15,
+    "end": 49.483333333333334
    },
    {
-    "text": "Erythroplakia usually has a sharp border.",
-    "start": 9.575,
-    "end": 11.716
+    "text": "So remember this. Fuzzy edge, think fungus. Sharp edge, think danger.",
+    "start": 50.133,
+    "end": 54.71633333333334
    }
   ]
  },
  "plaque": {
-  "hash": "003efc516fab",
-  "seconds": 12.975,
+  "hash": "mock",
+  "seconds": 31.983,
   "cues": {
-   "h": 0.403,
-   "a": 5.253,
-   "b": 7.303,
-   "c": 9.378
+   "h": 0.45,
+   "a": 8.183,
+   "b": 13.183,
+   "c": 16.1,
+   "e": 23.0
   },
   "captions": [
    {
-    "text": "Chronic plaque-type candidiasis replaces the old name, candidal leukoplakia.",
-    "start": 0.403,
-    "end": 5.253
+    "text": "Next, chronic plaque-type candidiasis. The old name was candidal leukoplakia, and that name is a good clue.",
+    "start": 0.45,
+    "end": 7.533333333333334
    },
    {
-    "text": "This white plaque cannot be removed, it can look identical to leukoplakia, and it's associated with dysplasia and malignant transformation.",
-    "start": 5.253,
-    "end": 12.425
+    "text": "It's a white plaque, but this time, you can't wipe it off. So it can look exactly like leukoplakia. It's also linked with dysplasia, and with malignant transformation. So this one needs a biopsy.",
+    "start": 8.183,
+    "end": 22.349666666666668
+   },
+   {
+    "text": "Here's a quick test. White, and it wipes off? Think thrush. White, and it stays? Think plaque-type candidiasis, or leukoplakia.",
+    "start": 23.0,
+    "end": 31.333333333333336
    }
   ]
  },
  "denture": {
-  "hash": "6606b3c6c833",
-  "seconds": 16.123,
+  "hash": "mock",
+  "seconds": 33.234,
   "cues": {
-   "h": 0.409,
-   "t1": 2.659,
-   "t2": 5.784,
-   "t3": 9.334,
-   "n": 12.748
+   "h": 0.45,
+   "n": 1.7,
+   "n2": 5.45,
+   "t1": 19.85,
+   "t2": 23.834,
+   "t3": 28.417
   },
   "captions": [
    {
-    "text": "Denture stomatitis has three types.",
-    "start": 0.409,
-    "end": 2.659
+    "text": "Now, denture stomatitis. Nearly seventy percent of complete denture wearers have it. Why so many? The denture covers the mucosa like a lid. It traps dead cells, and saliva can't wash the yeast away.",
+    "start": 0.45,
+    "end": 14.616666666666667
    },
    {
-    "text": "Type one: small red spots, from denture trauma.",
-    "start": 2.659,
-    "end": 5.784
+    "text": "There are three types, and they get worse step by step. Type one: small red spots, from denture trauma.",
+    "start": 15.267,
+    "end": 23.183666666666664
    },
    {
-    "text": "Type two: redness over most of the denture-covered mucosa.",
-    "start": 5.784,
-    "end": 9.334
-   },
-   {
-    "text": "Type three: the same redness, plus a granular surface.",
-    "start": 9.334,
-    "end": 12.423
-   },
-   {
-    "text": "It affects nearly seventy percent of complete denture wearers.",
-    "start": 12.748,
-    "end": 15.573
+    "text": "Type two: the redness spreads over most of the covered mucosa. Type three: the same redness, plus a granular, bumpy surface.",
+    "start": 23.834,
+    "end": 32.583999999999996
    }
   ]
  },
  "cheilitis": {
-  "hash": "f93a1a4bba3c",
-  "seconds": 15.476,
+  "hash": "mock",
+  "seconds": 27.583,
   "cues": {
-   "h": 0.407,
-   "a": 4.207,
-   "b": 8.857
+   "h": 0.45,
+   "a": 5.033,
+   "b": 13.183,
+   "c": 19.016
   },
   "captions": [
    {
-    "text": "Angular cheilitis means infected fissures at the corners of the mouth.",
-    "start": 0.407,
-    "end": 4.207
+    "text": "Angular cheilitis means infected cracks at the corners of the mouth. Two organisms work together here. Candida albicans, and Staphylococcus aureus. Remember that pair, because it decides the treatment.",
+    "start": 0.45,
+    "end": 12.533333333333335
    },
    {
-    "text": "Remember two organisms: Candida albicans, and Staphylococcus aureus.",
-    "start": 4.207,
-    "end": 8.857
-   },
-   {
-    "text": "And three associations: vitamin B twelve deficiency, iron deficiency, and loss of vertical dimension.",
-    "start": 8.857,
-    "end": 14.926
+    "text": "Then, three associations. Vitamin B twelve deficiency, iron deficiency, and loss of vertical dimension. When the bite collapses, the corners of the mouth fold, and a fold is a perfect place for infection.",
+    "start": 13.183,
+    "end": 26.933000000000003
    }
   ]
  },
  "mrg": {
-  "hash": "d1956ddbe429",
-  "seconds": 15.185,
+  "hash": "mock",
+  "seconds": 27.583,
   "cues": {
-   "h": 0.418,
-   "a": 6.143,
-   "b": 8.368,
-   "c": 11.593
+   "h": 0.45,
+   "a": 10.45,
+   "b": 14.433,
+   "c": 22.35
   },
   "captions": [
    {
-    "text": "Median rhomboid glossitis is an oval red area, in the center of the posterior dorsum of the tongue.",
-    "start": 0.418,
-    "end": 6.143
+    "text": "Median rhomboid glossitis is easy to recognise by its site. It's an oval red area, in the center of the tongue, at the back. It's red because the filiform papillae have atrophied.",
+    "start": 0.45,
+    "end": 13.783333333333333
    },
    {
-    "text": "The filiform papillae have atrophied.",
-    "start": 6.143,
-    "end": 8.368
-   },
-   {
-    "text": "A matching red patch on the palate is called a kissing lesion.",
-    "start": 8.368,
-    "end": 11.593
-   },
-   {
-    "text": "It's asymptomatic, and it does not increase cancer risk.",
-    "start": 11.593,
-    "end": 14.635
+    "text": "Sometimes the palate has a matching red patch, right where the tongue touches it. That's called a kissing lesion! It causes no symptoms, and it does not increase cancer risk.",
+    "start": 14.433,
+    "end": 26.933
    }
   ]
  },
  "hivcmc": {
-  "hash": "1b1d72efc1b9",
-  "seconds": 15.021,
+  "hash": "mock",
+  "seconds": 29.9,
   "cues": {
-   "h": 0.407,
-   "a": 4.257,
-   "b": 9.232
+   "h": 0.45,
+   "h2": 7.117,
+   "a": 12.35,
+   "b": 18.417
   },
   "captions": [
    {
-    "text": "More than ninety percent of AIDS patients have had oral candidiasis.",
-    "start": 0.407,
-    "end": 4.257
+    "text": "Two special situations. First, HIV. More than ninety percent of AIDS patients have had oral candidiasis. It can even be a warning sign that AIDS is developing.",
+    "start": 0.45,
+    "end": 11.700000000000001
    },
    {
-    "text": "In chronic mucocutaneous candidiasis, the skin and nails are involved too.",
-    "start": 4.257,
-    "end": 9.232
+    "text": "Second, chronic mucocutaneous candidiasis. Here, Candida also affects the skin, and the nails.",
+    "start": 12.35,
+    "end": 17.766666666666666
    },
    {
-    "text": "The defect is in interleukin seventeen immunity, which depends on T helper seventeen cells.",
-    "start": 9.232,
-    "end": 14.471
+    "text": "The problem is interleukin seventeen. Normally, T helper seventeen cells make it, and it protects the mucosa against Candida. When it's impaired, that protection is lost.",
+    "start": 18.417,
+    "end": 29.250333333333337
    }
   ]
  },
  "candidadx": {
-  "hash": "037438af7970",
-  "seconds": 14.069,
+  "hash": "mock",
+  "seconds": 34.067,
   "cues": {
-   "h": 0.402,
-   "a": 1.377,
-   "b": 2.952,
-   "c": 4.927,
-   "d": 7.602
+   "h": 0.45,
+   "a": 9.85,
+   "b": 14.85,
+   "c": 17.767,
+   "d": 20.917,
+   "e": 30.5
   },
   "captions": [
    {
-    "text": "For diagnosis, a smear shows hyphae.",
-    "start": 0.402,
-    "end": 2.952
+    "text": "How do we prove it's Candida? Remember, it lives in healthy mouths too. So finding a few yeast cells proves nothing.",
+    "start": 0.45,
+    "end": 9.2
    },
    {
-    "text": "Sabouraud agar grows the yeast.",
-    "start": 2.952,
-    "end": 4.927
+    "text": "On a smear, look for hyphae. Those long threads usually mean infection. Next, culture. Sabouraud agar grows the yeast. Pagano-Levin agar tells the species apart.",
+    "start": 9.85,
+    "end": 20.266666666666666
    },
    {
-    "text": "Pagano-Levin agar tells the species apart.",
-    "start": 4.927,
-    "end": 7.602
-   },
-   {
-    "text": "For chronic plaque-type, you also need a biopsy with PAS stain, to find the fungus and check for dysplasia.",
-    "start": 7.602,
-    "end": 13.519
+    "text": "And for the plaque type, take a biopsy with PAS stain, to find the fungus inside the tissue, and to check for dysplasia. So, Sabouraud grows it. Pagano-Levin names it.",
+    "start": 20.917,
+    "end": 33.417
    }
   ]
  },
  "candidatx": {
-  "hash": "bec3a9be0564",
-  "seconds": 32.032,
+  "hash": "mock",
+  "seconds": 51.617,
   "cues": {
-   "h": 0.402,
-   "a": 4.477,
-   "b": 6.741,
-   "c": 10.591,
-   "d": 15.466,
-   "t": 18.885,
-   "t1": 20.585,
-   "t2": 23.985,
-   "t3": 29.485
+   "h": 0.45,
+   "a": 9.85,
+   "b": 14.85,
+   "c": 20.917,
+   "d": 28.417,
+   "t": 35.734,
+   "t1": 37.401,
+   "t2": 41.151,
+   "t3": 47.217
   },
   "captions": [
    {
-    "text": "For treatment, the first goal is always to remove the predisposing factor.",
-    "start": 0.402,
-    "end": 4.477
+    "text": "Treatment. And the first step is not a drug. First, remove the cause. If the cause stays, the infection comes back.",
+    "start": 0.45,
+    "end": 9.2
    },
    {
-    "text": "Clean the denture, and leave it out at night.",
-    "start": 4.477,
-    "end": 6.393
+    "text": "With dentures, that means cleaning them, and taking them out at night. Then, the drugs. The first choice is the polyenes: nystatin, and amphotericin B.",
+    "start": 9.85,
+    "end": 20.266666666666666
    },
    {
-    "text": "The first-choice drugs are polyenes: nystatin and amphotericin B.",
-    "start": 6.741,
-    "end": 10.591
+    "text": "For angular cheilitis, use topical miconazole. Why? Because it works on both organisms, the Candida and the Staphylococcus. And type three denture stomatitis may need surgery, because the microbes hide deep in the fissures.",
+    "start": 20.917,
+    "end": 35.083666666666666
    },
    {
-    "text": "Angular cheilitis gets topical miconazole, because it works on both organisms.",
-    "start": 10.591,
-    "end": 15.466
+    "text": "Now, three drug traps. Azoles interact with warfarin, so the patient bleeds more. In HIV, Candida can become resistant to fluconazole. So use ketoconazole, or itraconazole.",
+    "start": 35.734,
+    "end": 46.56733333333333
    },
    {
-    "text": "Type three denture stomatitis may need surgical excision.",
-    "start": 15.466,
-    "end": 18.511
-   },
-   {
-    "text": "Now, three drug traps.",
-    "start": 18.885,
-    "end": 20.585
-   },
-   {
-    "text": "Azoles interact with warfarin, so bleeding increases.",
-    "start": 20.585,
-    "end": 23.985
-   },
-   {
-    "text": "Fluconazole resistance develops in HIV, so use ketoconazole or itraconazole.",
-    "start": 23.985,
-    "end": 29.485
-   },
-   {
-    "text": "And chlorhexidine counteracts nystatin.",
-    "start": 29.485,
-    "end": 31.482
+    "text": "And chlorhexidine counteracts nystatin. So don't use them together.",
+    "start": 47.217,
+    "end": 50.967
    }
   ]
  },
  "ohl": {
-  "hash": "a0be4d01b5c6",
-  "seconds": 19.339,
+  "hash": "mock",
+  "seconds": 37.816,
   "cues": {
-   "h": 0.398,
-   "a": 6.298,
-   "b": 9.898,
-   "c": 12.873,
-   "d": 15.398
+   "h": 0.45,
+   "a": 9.617,
+   "b": 15.683,
+   "c": 19.433,
+   "d": 28.833
   },
   "captions": [
    {
-    "text": "Oral hairy leukoplakia is strongly associated with Epstein-Barr virus, and low CD4 counts.",
-    "start": 0.398,
-    "end": 6.298
+    "text": "Last infection: oral hairy leukoplakia. This one isn't a fungus. It's a virus, Epstein-Barr, and it appears when CD4 cells are low. Look for white vertical lines, called corrugations, on the side of the tongue.",
+    "start": 0.45,
+    "end": 15.033333333333335
    },
    {
-    "text": "Look for white vertical corrugations on the lateral border of the tongue.",
-    "start": 6.298,
-    "end": 9.898
+    "text": "It's the second most common oral lesion in HIV. But be careful with one word: pathognomonic. It is not pathognomonic for HIV, because other immune problems can cause it too.",
+    "start": 15.683,
+    "end": 28.183
    },
    {
-    "text": "It's the second most common oral lesion in HIV, but it is not pathognomonic for HIV.",
-    "start": 9.898,
-    "end": 15.398
-   },
-   {
-    "text": "It's usually asymptomatic, with no increased risk of cancer.",
-    "start": 15.398,
-    "end": 18.789
+    "text": "It usually has no symptoms, and no increased risk of cancer. So despite its name, it's not a true leukoplakia.",
+    "start": 28.833,
+    "end": 37.166333333333334
    }
   ]
  },
  "quiz1": {
-  "hash": "6e6a1137b1b5",
-  "seconds": 43.863,
+  "hash": "mock",
+  "seconds": 63.617,
   "cues": {
-   "q1": 0.397,
-   "w1": 6.807,
-   "a1": 11.844,
-   "g1": 16.128,
-   "q2": 16.971,
-   "w2": 20.219,
-   "a2": 25.315,
-   "g2": 29.048,
-   "q3": 29.891,
-   "w3": 33.318,
-   "a3": 38.865
+   "q1": 0.45,
+   "w1": 11.517,
+   "a1": 16.517,
+   "g1": 25.917,
+   "q2": 26.717,
+   "w2": 30.7,
+   "a2": 35.7,
+   "g2": 40.517,
+   "q3": 41.317,
+   "w3": 47.384,
+   "a3": 53.384
   },
   "captions": [
    {
-    "text": "Question one.",
-    "start": 0.397,
-    "end": 1.397
+    "text": "Time to test yourself! Question one. A patient uses a steroid inhaler. The palate has a red area, with a diffuse border. What is it?",
+    "start": 0.45,
+    "end": 10.866666666666667
    },
    {
-    "text": "A patient uses a steroid inhaler.",
-    "start": 1.397,
-    "end": 3.547
+    "text": "The answer is B, erythematous candidiasis. The inhaler, and the fuzzy border, give it away. Erythroplakia would have a sharp border.",
+    "start": 16.517,
+    "end": 25.267
    },
    {
-    "text": "The palate has a red area with a diffuse border.",
-    "start": 3.547,
-    "end": 6.097
+    "text": "Question two. Which medium tells Candida species apart?",
+    "start": 26.717000000000002,
+    "end": 30.050333333333334
    },
    {
-    "text": "What is it?",
-    "start": 6.097,
-    "end": 6.507
+    "text": "It's C, Pagano-Levin agar. Sabouraud agar only grows the yeast.",
+    "start": 35.7,
+    "end": 39.86666666666667
    },
    {
-    "text": "B, erythematous candidiasis.",
-    "start": 11.844,
-    "end": 14.069
+    "text": "Question three. Read this one carefully. Which statement about hairy leukoplakia is false?",
+    "start": 41.317,
+    "end": 46.733666666666664
    },
    {
-    "text": "Erythroplakia would have a sharp border.",
-    "start": 14.069,
-    "end": 15.828
-   },
-   {
-    "text": "Question two.",
-    "start": 16.971,
-    "end": 17.996
-   },
-   {
-    "text": "Which medium tells Candida species apart?",
-    "start": 17.996,
-    "end": 19.919
-   },
-   {
-    "text": "C, Pagano-Levin agar.",
-    "start": 25.315,
-    "end": 26.89
-   },
-   {
-    "text": "Sabouraud agar is for growing the yeast.",
-    "start": 26.89,
-    "end": 28.748
-   },
-   {
-    "text": "Question three.",
-    "start": 29.891,
-    "end": 30.891
-   },
-   {
-    "text": "Which statement about hairy leukoplakia is false?",
-    "start": 30.891,
-    "end": 33.018
-   },
-   {
-    "text": "D.",
-    "start": 38.865,
-    "end": 39.115
-   },
-   {
-    "text": "It is not pathognomonic for HIV.",
-    "start": 39.115,
-    "end": 41.44
-   },
-   {
-    "text": "Other immune deficiencies cause it too.",
-    "start": 41.44,
-    "end": 43.313
+    "text": "The answer is D. It is not pathognomonic for HIV. The word false is easy to miss, so always read the question twice!",
+    "start": 53.384,
+    "end": 62.967333333333336
    }
   ]
  },
  "leukoplakia": {
-  "hash": "fe306d2d2047",
-  "seconds": 30.419,
+  "hash": "mock",
+  "seconds": 50.133,
   "cues": {
-   "h": 0.407,
-   "a": 5.973,
-   "b": 13.473,
-   "c": 19.368,
-   "d": 22.318
+   "h": 0.45,
+   "a": 9.85,
+   "x": 15.683,
+   "x1": 19.017,
+   "x2": 20.267,
+   "x3": 21.517,
+   "x4": 23.183,
+   "b": 27.583,
+   "c": 35.316,
+   "d": 39.066,
+   "e": 44.483
   },
   "captions": [
    {
-    "text": "Family two: potentially malignant disorders.",
-    "start": 0.407,
-    "end": 3.257
+    "text": "Family two: the potentially malignant disorders. These are the lesions that can become cancer, so learn the definitions, and the numbers.",
+    "start": 0.45,
+    "end": 9.2
    },
    {
-    "text": "Here, exams want definitions and numbers.",
-    "start": 3.257,
-    "end": 5.609
+    "text": "Leukoplakia is a white plaque, and a diagnosis of exclusion. What does that mean? It means you rule out everything else first. Is it Candida? Is it friction? Is it lichen planus? If nothing explains it, then you call it leukoplakia.",
+    "start": 9.85,
+    "end": 26.933333333333334
    },
    {
-    "text": "Leukoplakia is a white plaque, and a diagnosis of exclusion.",
-    "start": 5.973,
-    "end": 9.948
+    "text": "It affects about two percent of people. It's mostly seen after fifty, and more often in men.",
+    "start": 27.583,
+    "end": 34.666333333333334
    },
    {
-    "text": "You name it only after ruling out every other known white lesion.",
-    "start": 9.948,
-    "end": 13.473
-   },
-   {
-    "text": "Prevalence is one point five to two point six percent, mostly after fifty, and more often in men.",
-    "start": 13.473,
-    "end": 19.013
-   },
-   {
-    "text": "Homogeneous leukoplakia is uniformly white.",
-    "start": 19.368,
-    "end": 22.318
-   },
-   {
-    "text": "Non-homogeneous is mixed red and white.",
-    "start": 22.318,
-    "end": 24.918
-   },
-   {
-    "text": "It's also called speckled leukoplakia, or erythroleukoplakia, and it carries a higher risk.",
-    "start": 24.918,
-    "end": 29.869
+    "text": "There are two types. Homogeneous is white all over. Non-homogeneous is white mixed with red. It's also called speckled leukoplakia, or erythroleukoplakia. And which one is more dangerous? The one with red in it.",
+    "start": 35.316,
+    "end": 49.48266666666667
    }
   ]
  },
  "erythroplakia": {
-  "hash": "3b043c8a6a63",
-  "seconds": 24.833,
+  "hash": "mock",
+  "seconds": 44.3,
   "cues": {
-   "h": 0.4,
-   "a": 4.925,
-   "b": 10.766,
-   "c": 17.791
+   "h": 0.45,
+   "a": 8.367,
+   "b": 14.433,
+   "c": 23.833,
+   "d": 34.9,
+   "d2": 39.483
   },
   "captions": [
    {
-    "text": "Erythroplakia is a fiery red patch that can't be explained by any other disease.",
-    "start": 0.4,
-    "end": 4.925
+    "text": "Now, the one you must never miss. Erythroplakia is a fiery red patch, that no other disease can explain. It's rare, equal in men and women, and usually, it doesn't even hurt.",
+    "start": 0.45,
+    "end": 13.783333333333335
    },
    {
-    "text": "It's rare, about zero point zero two to zero point one percent, and equal in men and women.",
-    "start": 4.925,
-    "end": 10.445
+    "text": "But look at this number. In one report, ninety-one percent of erythroplakias showed invasive carcinoma, or carcinoma in situ. Ninety-one percent!",
+    "start": 14.433,
+    "end": 23.183
    },
    {
-    "text": "But it's far more dangerous.",
-    "start": 10.766,
-    "end": 12.516
+    "text": "So here's the rule. A red lesion with no clear cause, that's still there after two weeks, is considered cancer, until a biopsy proves otherwise.",
+    "start": 23.833,
+    "end": 34.24966666666667
    },
    {
-    "text": "In one report, ninety-one percent showed invasive carcinoma or carcinoma in situ.",
-    "start": 12.516,
-    "end": 17.791
-   },
-   {
-    "text": "So a red lesion with no clear cause, that stays after two weeks, is considered cancer until a biopsy proves otherwise.",
-    "start": 17.791,
-    "end": 24.283
+    "text": "Compare the two. Leukoplakia is common, and can sometimes become cancer. Erythroplakia is rare, but it's frequently a step before cancer.",
+    "start": 34.9,
+    "end": 43.65
    }
   ]
  },
  "pvl": {
-  "hash": "5c1569b499e3",
-  "seconds": 17.096,
+  "hash": "mock",
+  "seconds": 37.817,
   "cues": {
-   "s": 0.393,
-   "h": 4.331,
-   "a": 7.656,
-   "b": 12.881
+   "s": 0.45,
+   "h": 9.017,
+   "a": 19.25,
+   "b": 27.167
   },
   "captions": [
    {
-    "text": "The high-risk sites are the floor of the mouth, and the lateral borders of the tongue.",
-    "start": 0.393,
-    "end": 3.983
+    "text": "Where is the risk highest? Two sites: the floor of the mouth, and the lateral borders of the tongue.",
+    "start": 0.45,
+    "end": 8.366666666666667
    },
    {
-    "text": "Proliferative verrucous leukoplakia is the aggressive one.",
-    "start": 4.331,
-    "end": 7.656
+    "text": "There's also an aggressive form, called proliferative verrucous leukoplakia. The name describes it. Proliferative: it keeps spreading. Verrucous: it looks like a wart.",
+    "start": 9.017,
+    "end": 18.60033333333333
    },
    {
-    "text": "Think of an older woman, with a spreading white lesion on the lower gingiva, that keeps coming back.",
-    "start": 7.656,
-    "end": 12.881
-   },
-   {
-    "text": "Histology may look benign, but the malignant potential is very high.",
-    "start": 12.881,
-    "end": 16.546
+    "text": "The typical patient is an older woman, with a white lesion on the lower gingiva, that keeps coming back. And here's the trap. Under the microscope, it may look benign. But it behaves like a malignancy, and its malignant potential is very high.",
+    "start": 19.25,
+    "end": 37.16666666666667
    }
   ]
  },
  "pmdtx": {
-  "hash": "8684a0d4d676",
-  "seconds": 27.937,
+  "hash": "mock",
+  "seconds": 52.217,
   "cues": {
-   "h": 0.391,
-   "a": 2.216,
-   "b": 5.641,
-   "c": 8.366,
-   "d": 10.257,
-   "e": 20.072,
-   "f": 22.322,
-   "g": 23.847
+   "h": 0.45,
+   "a": 5.033,
+   "b": 9.2,
+   "c": 15.45,
+   "d": 19.433,
+   "d2": 28.0,
+   "d3": 35.5,
+   "e": 41.15,
+   "f": 46.15,
+   "g": 47.817
   },
   "captions": [
    {
-    "text": "How do you manage a suspicious patch?",
-    "start": 0.391,
-    "end": 2.216
+    "text": "So, your patient has a suspicious patch. What do you do? Step one. Remove any possible cause, like a sharp tooth. Step two. Give it two weeks. If it hasn't healed by then, take a biopsy. Step three. Surgery is the treatment of choice.",
+    "start": 0.45,
+    "end": 18.783333333333335
    },
    {
-    "text": "First, remove any possible cause, such as a sharp tooth.",
-    "start": 2.216,
-    "end": 5.641
+    "text": "But surgery doesn't end the story. Carcinoma is almost equally common, with or without surgery. How can that be?",
+    "start": 19.433,
+    "end": 27.349666666666668
    },
    {
-    "text": "If it hasn't healed in two weeks, take a biopsy.",
-    "start": 5.641,
-    "end": 8.366
+    "text": "The answer is field cancerization. The mucosa around the lesion looks normal, but its genes are already damaged. So cancer can still start there, even after the lesion is gone.",
+    "start": 28.0,
+    "end": 40.5
    },
    {
-    "text": "Surgery is the treatment of choice.",
-    "start": 8.366,
-    "end": 9.93
-   },
-   {
-    "text": "But carcinoma is almost equally common with or without surgery.",
-    "start": 10.257,
-    "end": 14.282
-   },
-   {
-    "text": "The reason is field cancerization: genetic damage in the normal-looking mucosa around the lesion.",
-    "start": 14.282,
-    "end": 19.726
-   },
-   {
-    "text": "Follow up every three months for the first year, then every six months.",
-    "start": 20.072,
-    "end": 23.847
-   },
-   {
-    "text": "After five years without relapse, self-examination is reasonable.",
-    "start": 23.847,
-    "end": 27.387
+    "text": "That's why we follow up. Every three months in the first year, then every six months. After five years with no relapse, self-examination is reasonable.",
+    "start": 41.15,
+    "end": 51.56666666666666
    }
   ]
  },
  "osf": {
-  "hash": "bc04d125ea00",
-  "seconds": 29.075,
+  "hash": "mock",
+  "seconds": 49.3,
   "cues": {
-   "h": 0.405,
-   "a": 3.33,
-   "b": 8.78,
-   "c": 13.505,
-   "d": 15.78,
-   "e": 19.655,
-   "f": 22.556,
-   "g": 25.381
+   "h": 0.45,
+   "a": 4.617,
+   "a2": 7.117,
+   "a3": 11.7,
+   "b": 18.6,
+   "c": 21.934,
+   "d": 24.85,
+   "e": 30.084,
+   "f": 40.317,
+   "g": 44.9
   },
   "captions": [
    {
-    "text": "Oral submucous fibrosis comes from areca nut.",
-    "start": 0.405,
-    "end": 3.33
+    "text": "Oral submucous fibrosis comes from one habit: chewing areca nut. It contains an alkaloid called arecoline. Arecoline makes the body build more collagen, and break down less. So the soft tissue slowly turns stiff.",
+    "start": 0.45,
+    "end": 14.616666666666667
    },
    {
-    "text": "Its alkaloid, arecoline, disturbs collagen metabolism, and the tissue becomes fibrous.",
-    "start": 3.33,
-    "end": 8.419
+    "text": "Learn the order, because it's a classic question. First, red lesions, sometimes with petechiae and vesicles. Then the mucosa turns pale, like marble. Then the most prominent feature: fibrous bands, under a thin epithelium.",
+    "start": 15.267,
+    "end": 29.433666666666667
    },
    {
-    "text": "Learn the order.",
-    "start": 8.78,
-    "end": 9.905
+    "text": "Now the symptoms make sense. The bands are stiff, so the mouth can't open fully. The epithelium is thin, so spicy food burns.",
+    "start": 30.084,
+    "end": 39.66733333333333
    },
    {
-    "text": "First, red lesions, sometimes with petechiae and vesicles.",
-    "start": 9.905,
-    "end": 13.505
-   },
-   {
-    "text": "Then, pale, marbled mucosa.",
-    "start": 13.505,
-    "end": 15.78
-   },
-   {
-    "text": "Then the most prominent feature: fibrous bands under thin epithelium.",
-    "start": 15.78,
-    "end": 19.655
-   },
-   {
-    "text": "The mouth can't open fully, and spicy food burns.",
-    "start": 19.655,
-    "end": 22.181
-   },
-   {
-    "text": "Stop the habit, and early lesions may regress.",
-    "start": 22.556,
-    "end": 25.381
-   },
-   {
-    "text": "Malignant transformation is about eight percent over ten years.",
-    "start": 25.381,
-    "end": 28.525
+    "text": "Treatment starts with stopping the habit. Then, early lesions may regress. But about eight percent become malignant, over ten years.",
+    "start": 40.317,
+    "end": 48.650333333333336
    }
   ]
  },
  "quiz2": {
-  "hash": "d400a0954fb5",
-  "seconds": 26.24,
+  "hash": "mock",
+  "seconds": 35.516,
   "cues": {
-   "q1": 0.392,
-   "w1": 4.65,
-   "a1": 9.711,
-   "g1": 12.865,
-   "q2": 13.708,
-   "w2": 17.531,
-   "a2": 22.626
+   "q1": 0.45,
+   "w1": 7.35,
+   "a1": 12.35,
+   "g1": 16.333,
+   "q2": 17.133,
+   "w2": 22.366,
+   "a2": 27.366
   },
   "captions": [
    {
-    "text": "Question four.",
-    "start": 0.392,
-    "end": 1.492
+    "text": "Two more questions. Question four. Which lesion is most likely to show carcinoma on biopsy?",
+    "start": 0.45,
+    "end": 6.7
    },
    {
-    "text": "Which lesion is most likely to show carcinoma on biopsy?",
-    "start": 1.492,
-    "end": 4.35
+    "text": "It's A, erythroplakia. Remember that number: ninety-one percent.",
+    "start": 12.35,
+    "end": 15.683333333333334
    },
    {
-    "text": "A, erythroplakia.",
-    "start": 9.711,
-    "end": 11.036
+    "text": "Question five. What is the first sign of oral submucous fibrosis?",
+    "start": 17.133,
+    "end": 21.71633333333333
    },
    {
-    "text": "Ninety-one percent, in that report.",
-    "start": 11.036,
-    "end": 12.565
+    "text": "The answer is C, erythematous lesions. The fibrous bands are the most prominent sign, but they come later.",
+    "start": 27.366,
+    "end": 34.866
+   }
+  ]
+ },
+ "recap1": {
+  "hash": "mock",
+  "seconds": 27.399,
+  "cues": {
+   "h": 0.45,
+   "c1": 3.783,
+   "c2": 5.867,
+   "c3": 7.533,
+   "c4": 10.683,
+   "c5": 15.266,
+   "c6": 16.933,
+   "z": 20.916
+  },
+  "captions": [
+   {
+    "text": "Let's finish part one with a quick recap. Fuzzy red border: erythematous candidiasis. Sharp red border: erythroplakia. White, and it wipes off: thrush.",
+    "start": 0.45,
+    "end": 10.033333333333335
    },
    {
-    "text": "Question five.",
-    "start": 13.708,
-    "end": 14.783
+    "text": "Vertical white lines on the side of the tongue: hairy leukoplakia. Fibrous bands: submucous fibrosis. Not healed in two weeks: take a biopsy.",
+    "start": 10.683,
+    "end": 20.266333333333332
    },
    {
-    "text": "What is the first sign of oral submucous fibrosis?",
-    "start": 14.783,
-    "end": 17.231
+    "text": "That's part one! Take a short break, and I'll see you in part two.",
+    "start": 20.916,
+    "end": 26.749333333333333
+   }
+  ]
+ },
+ "intro2": {
+  "hash": "mock",
+  "seconds": 20.084,
+  "cues": {
+   "t": 0.45,
+   "a": 1.283,
+   "b": 10.267,
+   "c": 15.267
+  },
+  "captions": [
+   {
+    "text": "Welcome back! This is part two of red and white lesions. We'll cover the last five families, starting with the immune diseases.",
+    "start": 0.45,
+    "end": 9.616666666666667
    },
    {
-    "text": "C, erythematous lesions.",
-    "start": 22.626,
-    "end": 24.301
-   },
-   {
-    "text": "The fibrous bands come later.",
-    "start": 24.301,
-    "end": 25.69
+    "text": "Same idea as before: understand the reason, and the facts will stick. Then, five more questions, and a fast recap of everything.",
+    "start": 10.267,
+    "end": 19.433666666666667
    }
   ]
  },
  "olpcause": {
-  "hash": "3dd0a7132245",
-  "seconds": 27.095,
+  "hash": "mock",
+  "seconds": 41.983,
   "cues": {
-   "h": 0.407,
-   "a": 5.289,
-   "b": 9.039,
-   "c": 12.064,
-   "d": 15.539,
-   "e": 18.314,
-   "f": 23.414
+   "h": 0.45,
+   "a": 5.867,
+   "b": 10.867,
+   "c": 21.1,
+   "d": 25.266,
+   "e": 30.916,
+   "f": 37.583
   },
   "captions": [
    {
-    "text": "Family three: immunopathologic diseases.",
-    "start": 0.407,
-    "end": 3.107
+    "text": "Family three: the immunopathologic diseases. And the big one is oral lichen planus. We don't know what starts it. But we do know what happens. The body's own CD8 T cells attack the basal cells of the epithelium.",
+    "start": 0.45,
+    "end": 16.283333333333335
    },
    {
-    "text": "The big one is oral lichen planus.",
-    "start": 3.107,
-    "end": 4.943
+    "text": "Keep that picture in mind, because it explains the histology. The T cells gather under the epithelium, in a band. And the basal cells they attack break down. That's called liquefaction degeneration.",
+    "start": 16.933,
+    "end": 30.266333333333336
    },
    {
-    "text": "The cause is unknown, but the mechanism is cell-mediated.",
-    "start": 5.289,
-    "end": 9.039
-   },
-   {
-    "text": "CD8 T cells attack the basal cell layer.",
-    "start": 9.039,
-    "end": 12.064
-   },
-   {
-    "text": "Histology shows a band-like infiltrate under the epithelium, and liquefaction degeneration of the basal cells.",
-    "start": 12.064,
-    "end": 17.987
-   },
-   {
-    "text": "It affects women more than men, usually after forty, with a mean onset at fifty-three.",
-    "start": 18.314,
-    "end": 23.414
-   },
-   {
-    "text": "It's associated with hepatitis C, and thyroid disease.",
-    "start": 23.414,
-    "end": 26.545
+    "text": "Who gets it? More often women, usually after forty. The mean age of onset is fifty-three. It's also associated with hepatitis C, and thyroid disease.",
+    "start": 30.916,
+    "end": 41.33266666666667
    }
   ]
  },
  "olpforms": {
-  "hash": "13b2c695838d",
-  "seconds": 17.721,
+  "hash": "mock",
+  "seconds": 39.301,
   "cues": {
-   "h": 0.381,
-   "k": 4.631,
-   "k1": 6.356,
-   "k2": 7.106,
-   "k3": 7.731,
-   "k4": 8.381,
-   "k5": 9.181,
-   "k6": 9.781,
-   "a": 10.693,
-   "b": 13.668,
-   "c": 15.693
+   "h": 0.45,
+   "k": 10.267,
+   "k1": 12.35,
+   "k2": 12.767,
+   "k3": 13.184,
+   "k4": 13.6,
+   "k5": 14.017,
+   "k6": 14.434,
+   "e": 15.917,
+   "e1": 20.5,
+   "e2": 25.5,
+   "a": 30.734,
+   "b": 34.484,
+   "c": 36.567
   },
   "captions": [
    {
-    "text": "It's typically bilateral and symmetric, and the hallmark is Wickham's striae.",
-    "start": 0.381,
-    "end": 4.631
+    "text": "What will you see? Usually, lesions on both sides, nearly symmetric. And the hallmark: fine white lines, like lace, called Wickham's striae.",
+    "start": 0.45,
+    "end": 9.616666666666667
    },
    {
-    "text": "There are six clinical forms.",
-    "start": 4.631,
-    "end": 6.356
+    "text": "There are six clinical forms. Reticular, papular, plaque-like, erythematous, ulcerative, and bullous.",
+    "start": 10.267,
+    "end": 15.266999999999998
    },
    {
-    "text": "Reticular, papular, plaque-like, erythematous, ulcerative, and bullous.",
-    "start": 6.356,
-    "end": 10.345
+    "text": "Why so many? It depends on how strong the inflammation is. Mild inflammation makes the epithelium build extra keratin, so it turns white. Strong inflammation destroys the epithelium, so it turns red, or ulcerates.",
+    "start": 15.917,
+    "end": 30.083666666666666
    },
    {
-    "text": "The first three are white, and usually asymptomatic.",
-    "start": 10.693,
-    "end": 13.668
-   },
-   {
-    "text": "Ulcerative is the most disabling.",
-    "start": 13.668,
-    "end": 15.693
-   },
-   {
-    "text": "Bullous is very unusual.",
-    "start": 15.693,
-    "end": 17.171
+    "text": "So the first three are white, and usually painless. Ulcerative is the most disabling. And bullous is very unusual.",
+    "start": 30.734,
+    "end": 38.65066666666667
    }
   ]
  },
  "olpskin": {
-  "hash": "ae129290835d",
-  "seconds": 14.097,
+  "hash": "mock",
+  "seconds": 23.833,
   "cues": {
-   "h": 0.425,
-   "a": 1.975,
-   "b": 7.825,
-   "c": 10.825
+   "h": 0.45,
+   "a": 3.367,
+   "b": 13.183,
+   "c": 16.516
   },
   "captions": [
    {
-    "text": "Check the rest of the body.",
-    "start": 0.425,
-    "end": 1.975
+    "text": "Lichen planus isn't only in the mouth. About fifteen percent of these patients have skin lesions. They're itchy and flat-topped, and they prefer the trunk, and the flexor surfaces.",
+    "start": 0.45,
+    "end": 12.533333333333335
    },
    {
-    "text": "About fifteen percent have skin lesions: itchy, flat-topped, on the trunk and flexor surfaces.",
-    "start": 1.975,
-    "end": 7.825
-   },
-   {
-    "text": "Twenty percent of women also have genital lesions.",
-    "start": 7.825,
-    "end": 10.825
-   },
-   {
-    "text": "New lesions after trauma are called the Koebner phenomenon.",
-    "start": 10.825,
-    "end": 13.547
+    "text": "Twenty percent of women also have genital lesions. And if new lesions appear where the skin was scratched or injured, that's the Koebner phenomenon.",
+    "start": 13.183,
+    "end": 23.183
    }
   ]
  },
  "olpdx": {
-  "hash": "f0b835ba6290",
-  "seconds": 19.658,
+  "hash": "mock",
+  "seconds": 34.667,
   "cues": {
-   "h": 0.398,
-   "a": 3.548,
-   "b": 8.568,
-   "b1": 9.918,
-   "b2": 16.068
+   "h": 0.45,
+   "a": 5.867,
+   "a2": 10.867,
+   "a3": 12.533,
+   "b": 22.35,
+   "b1": 23.6,
+   "b2": 28.6
   },
   "captions": [
    {
-    "text": "A clinical diagnosis needs striae or papules.",
-    "start": 0.398,
-    "end": 3.548
+    "text": "How do you make the diagnosis? You need to see striae, or papules. But sometimes the gingiva is just red, with no striae at all. Then, take a biopsy. Take it as far as possible from the gingival pocket, because the pocket has its own inflammation, and that confuses the picture.",
+    "start": 0.45,
+    "end": 21.700000000000003
    },
    {
-    "text": "If the gingiva is only red, take a biopsy, as far as possible from the gingival pocket.",
-    "start": 3.548,
-    "end": 8.233
-   },
-   {
-    "text": "And know the look-alikes.",
-    "start": 8.568,
-    "end": 9.918
-   },
-   {
-    "text": "If the epithelium peels off with gentle rubbing, that's Nikolsky's phenomenon, and it points to pemphigoid.",
-    "start": 9.918,
-    "end": 16.068
-   },
-   {
-    "text": "A plaque with no striae or papules points to leukoplakia.",
-    "start": 16.068,
-    "end": 19.108
+    "text": "Now, two look-alikes. In pemphigoid, the epithelium peels off with gentle rubbing. That's Nikolsky's phenomenon. And a white plaque with no striae, and no papules, points to leukoplakia.",
+    "start": 22.35,
+    "end": 34.016666666666666
    }
   ]
  },
  "olptx": {
-  "hash": "8883dcef097e",
-  "seconds": 20.494,
+  "hash": "mock",
+  "seconds": 37.401,
   "cues": {
-   "h": 0.418,
-   "a": 2.118,
-   "b": 6.668,
-   "c": 8.668,
-   "d": 12.294,
-   "e": 16.344
+   "h": 0.45,
+   "a": 7.95,
+   "b": 14.017,
+   "c": 15.684,
+   "d": 18.834,
+   "e": 29.251
   },
   "captions": [
    {
-    "text": "Treatment goes in steps.",
-    "start": 0.418,
-    "end": 2.118
+    "text": "Treatment goes in steps, like a ladder. The immune system is the problem, so we calm it down. First line: topical steroids, such as clobetasol, as a rinse, or a gel.",
+    "start": 0.45,
+    "end": 13.366666666666667
    },
    {
-    "text": "First line: topical steroids, such as clobetasol, as a rinse or a gel.",
-    "start": 2.118,
-    "end": 6.668
+    "text": "Second line: systemic steroids. Third line: systemic immunosuppressants, like azathioprine.",
+    "start": 14.017,
+    "end": 18.183666666666667
    },
    {
-    "text": "Second line: systemic steroids.",
-    "start": 6.668,
-    "end": 8.668
-   },
-   {
-    "text": "Third line: systemic immunosuppressants, like azathioprine.",
-    "start": 8.668,
-    "end": 11.933
-   },
-   {
-    "text": "Half of these lesions carry Candida, so you may need an antifungal first.",
-    "start": 12.294,
-    "end": 16.344
-   },
-   {
-    "text": "The cancer risk is small but real, up to one point three percent.",
-    "start": 16.344,
-    "end": 19.944
+    "text": "But be careful. Half of these lesions also carry Candida, and steroids can make a fungal infection worse. So you may need an antifungal first. And follow these patients up. The cancer risk is small, but real. Up to one point three percent.",
+    "start": 18.834,
+    "end": 36.75066666666667
    }
   ]
  },
  "lichenoid": {
-  "hash": "45bbf2d58fe4",
-  "seconds": 32.421,
+  "hash": "mock",
+  "seconds": 59.717,
   "cues": {
-   "h": 0.407,
-   "a": 6.224,
-   "a2": 10.599,
-   "a3": 12.774,
-   "b": 17.451,
-   "b2": 20.551,
-   "c": 23.289,
-   "c2": 27.864
+   "h": 0.45,
+   "h2": 9.617,
+   "a": 14.017,
+   "a2": 18.6,
+   "a3": 24.017,
+   "b": 30.084,
+   "b2": 37.167,
+   "c": 45.317,
+   "c2": 53.234
   },
   "captions": [
    {
-    "text": "Three conditions copy lichen planus so well that even histology can't separate them.",
-    "start": 0.407,
-    "end": 5.057
+    "text": "Now, three conditions that copy lichen planus. They look the same, even under the microscope. So how do you tell them apart? You ask the patient. The history gives the answer.",
+    "start": 0.45,
+    "end": 13.366666666666667
    },
    {
-    "text": "The history does.",
-    "start": 5.057,
-    "end": 5.875
+    "text": "First, a contact reaction. It's a delayed allergy, mostly to amalgam. The clue is the place. The lesion sits exactly where the filling touches. Replace that filling, and at least ninety percent are cured, or clearly better.",
+    "start": 14.017,
+    "end": 29.433666666666667
    },
    {
-    "text": "A contact reaction is a delayed hypersensitivity, mostly to amalgam.",
-    "start": 6.224,
-    "end": 10.599
+    "text": "Second, a drug reaction. This one is tricky, because it can appear months after starting the drug. The most reliable test is to stop the drug, and watch it heal. That can take several weeks.",
+    "start": 30.084,
+    "end": 44.66733333333333
    },
    {
-    "text": "The lesion sits where the filling touches.",
-    "start": 10.599,
-    "end": 12.774
-   },
-   {
-    "text": "Replace that filling, and at least ninety percent are cured, or clearly improve.",
-    "start": 12.774,
-    "end": 17.099
-   },
-   {
-    "text": "A drug eruption can appear months after starting the drug.",
-    "start": 17.451,
-    "end": 20.551
-   },
-   {
-    "text": "Stopping the drug is the most reliable test.",
-    "start": 20.551,
-    "end": 22.938
-   },
-   {
-    "text": "Graft versus host disease follows an allogeneic hematopoietic cell transplant.",
-    "start": 23.289,
-    "end": 27.864
-   },
-   {
-    "text": "It's more widespread, often with dry mouth, and skin and liver involvement.",
-    "start": 27.864,
-    "end": 31.871
+    "text": "Third, graft versus host disease. After a stem cell transplant, the donor's immune cells attack the patient's own tissues. So it's more widespread, often with a dry mouth, and skin and liver problems.",
+    "start": 45.317,
+    "end": 59.067
    }
   ]
  },
  "lupus": {
-  "hash": "e97816c1a73f",
-  "seconds": 30.639,
+  "hash": "mock",
+  "seconds": 49.717,
   "cues": {
-   "h": 0.418,
-   "a": 2.418,
-   "b": 4.943,
-   "c": 10.368,
-   "d": 13.418,
-   "e": 17.005,
-   "f": 20.48,
-   "g": 24.605,
-   "i": 26.73
+   "h": 0.45,
+   "a": 3.367,
+   "b": 6.283,
+   "c": 16.517,
+   "d": 23.184,
+   "e": 28.417,
+   "f": 33.834,
+   "g": 38.0,
+   "i": 43.234
   },
   "captions": [
    {
-    "text": "Last in this family: lupus.",
-    "start": 0.418,
-    "end": 2.418
+    "text": "The last one in this family: lupus. It mostly affects women of reproductive age. The oral lesion has a red center, with fine white lines around it, like the hairs of a brush. That's the brush border.",
+    "start": 0.45,
+    "end": 15.866666666666667
    },
    {
-    "text": "It's mostly in women of reproductive age.",
-    "start": 2.418,
-    "end": 4.943
+    "text": "So how is it different from lichen planus? Lupus is usually asymmetric. Lichen planus is symmetric. Look at the hard palate, the buccal mucosa, and the gingiva.",
+    "start": 16.517,
+    "end": 27.767000000000003
    },
    {
-    "text": "The oral lesion has a red center, with fine white striae radiating around it, like a brush border.",
-    "start": 4.943,
-    "end": 10.368
+    "text": "To diagnose systemic lupus, you need at least four of the ten criteria. In the blood, anti-DNA, and anti-Smith antibodies, are almost pathognomonic. Antinuclear antibodies are not, because other rheumatic diseases have them too.",
+    "start": 28.417,
+    "end": 42.583666666666666
    },
    {
-    "text": "Unlike lichen planus, it's usually asymmetric.",
-    "start": 10.368,
-    "end": 13.418
-   },
-   {
-    "text": "Common sites are the hard palate, buccal mucosa, and gingiva.",
-    "start": 13.418,
-    "end": 16.621
-   },
-   {
-    "text": "Systemic lupus needs four or more of the ten criteria.",
-    "start": 17.005,
-    "end": 20.48
-   },
-   {
-    "text": "Anti-DNA and anti-Smith antibodies are almost pathognomonic.",
-    "start": 20.48,
-    "end": 24.605
-   },
-   {
-    "text": "Antinuclear antibodies are not.",
-    "start": 24.605,
-    "end": 26.73
-   },
-   {
-    "text": "And it responds to topical steroids more slowly than lichen planus.",
-    "start": 26.73,
-    "end": 30.089
+    "text": "And one last difference. Lupus responds to topical steroids more slowly than lichen planus.",
+    "start": 43.234,
+    "end": 49.06733333333334
    }
   ]
  },
  "quiz3": {
-  "hash": "1347738d6b03",
-  "seconds": 40.394,
+  "hash": "mock",
+  "seconds": 53.284,
   "cues": {
-   "q1": 0.393,
-   "w1": 6.563,
-   "a1": 11.597,
-   "g1": 14.619,
-   "q2": 15.462,
-   "w2": 19.912,
-   "a2": 24.962,
-   "g2": 30.663,
-   "q3": 31.506,
-   "w3": 35.024,
-   "a3": 39.108
+   "q1": 0.45,
+   "w1": 10.267,
+   "a1": 15.267,
+   "g1": 22.584,
+   "q2": 23.384,
+   "w2": 28.201,
+   "a2": 33.201,
+   "g2": 41.351,
+   "q3": 42.151,
+   "w3": 47.384,
+   "a3": 51.384
   },
   "captions": [
    {
-    "text": "Question six.",
-    "start": 0.393,
-    "end": 1.493
+    "text": "Your turn! Question six. A white, lace-like lesion, on one cheek only. It touches an amalgam filling. What's the best next step?",
+    "start": 0.45,
+    "end": 9.616666666666667
    },
    {
-    "text": "A white, lace-like lesion on one cheek, touching an amalgam filling.",
-    "start": 1.493,
-    "end": 5.093
+    "text": "It's B, replace the filling. One side only, right next to amalgam? That's a contact reaction.",
+    "start": 15.267,
+    "end": 21.933666666666667
    },
    {
-    "text": "What is the best next step?",
-    "start": 5.093,
-    "end": 6.263
+    "text": "Question seven. Which finding is almost pathognomonic for systemic lupus?",
+    "start": 23.384,
+    "end": 27.550666666666668
    },
    {
-    "text": "B, replace the filling.",
-    "start": 11.597,
-    "end": 12.997
+    "text": "The answer is D, anti-Smith antibodies. Don't fall for antinuclear antibodies. They appear in other rheumatic diseases too.",
+    "start": 33.201,
+    "end": 40.701
    },
    {
-    "text": "This is a contact reaction.",
-    "start": 12.997,
-    "end": 14.319
+    "text": "Question eight. Which form of lichen planus is the most disabling?",
+    "start": 42.150999999999996,
+    "end": 46.73433333333333
    },
    {
-    "text": "Question seven.",
-    "start": 15.462,
-    "end": 16.662
-   },
-   {
-    "text": "Which finding is almost pathognomonic for systemic lupus?",
-    "start": 16.662,
-    "end": 19.612
-   },
-   {
-    "text": "D, anti-Smith antibodies.",
-    "start": 24.962,
-    "end": 27.087
-   },
-   {
-    "text": "Antinuclear antibodies appear in other rheumatic diseases too.",
-    "start": 27.087,
-    "end": 30.363
-   },
-   {
-    "text": "Question eight.",
-    "start": 31.506,
-    "end": 32.431
-   },
-   {
-    "text": "Which form of lichen planus is the most disabling?",
-    "start": 32.431,
-    "end": 34.724
-   },
-   {
-    "text": "A, ulcerative.",
-    "start": 39.108,
-    "end": 39.844
+    "text": "It's A, ulcerative.",
+    "start": 51.384,
+    "end": 52.634
    }
   ]
  },
  "allergic": {
-  "hash": "a4321fc33bed",
-  "seconds": 12.701,
+  "hash": "mock",
+  "seconds": 20.083,
   "cues": {
-   "h": 0.407,
-   "a": 7.357,
-   "b": 9.907
+   "h": 0.45,
+   "a": 8.783,
+   "b": 13.6
   },
   "captions": [
    {
-    "text": "Family four: allergic reactions.",
-    "start": 0.407,
-    "end": 2.657
+    "text": "Family four: allergic reactions. You've already met the contact reaction. The other one is an allergy to toothpaste, or mouthwash. The usual suspects are the flavours, like cinnamon, and carvone.",
+    "start": 0.45,
+    "end": 12.95
    },
    {
-    "text": "You've met the contact reaction.",
-    "start": 2.657,
-    "end": 4.432
-   },
-   {
-    "text": "The other one is allergy to toothpaste or mouthwash.",
-    "start": 4.432,
-    "end": 7.357
-   },
-   {
-    "text": "The usual suspects are cinnamon and carvone.",
-    "start": 7.357,
-    "end": 9.907
-   },
-   {
-    "text": "The gingiva turns fiery red and swollen.",
-    "start": 9.907,
-    "end": 12.151
+    "text": "The gingiva turns fiery red, and swollen. Stop using the product, and it heals.",
+    "start": 13.6,
+    "end": 19.433333333333334
    }
   ]
  },
  "smokeless": {
-  "hash": "e9648b9c14b8",
-  "seconds": 11.686,
+  "hash": "mock",
+  "seconds": 16.517,
   "cues": {
-   "h": 0.407,
-   "a": 6.057,
-   "b": 8.932
+   "h": 0.45,
+   "a": 7.533,
+   "b": 12.95
   },
   "captions": [
    {
-    "text": "Family five: toxic reactions.",
-    "start": 0.407,
-    "end": 2.907
-   },
-   {
-    "text": "Smokeless tobacco leaves a wrinkled area where it's held.",
-    "start": 2.907,
-    "end": 6.057
-   },
-   {
-    "text": "The mucosa usually recovers within a couple of months, but the gingival recession is irreversible.",
-    "start": 6.057,
-    "end": 11.136
+    "text": "Family five: toxic reactions. First, smokeless tobacco. It leaves a white, wrinkled area, exactly where it's held. Stop the habit, and the mucosa usually recovers in a couple of months. But the gingival recession stays. It's irreversible.",
+    "start": 0.45,
+    "end": 15.866666666666667
    }
   ]
  },
  "smoker": {
-  "hash": "33c8379e1066",
-  "seconds": 16.609,
+  "hash": "mock",
+  "seconds": 32.817,
   "cues": {
-   "h": 0.446,
-   "a": 3.121,
-   "b": 6.371,
-   "c": 9.195,
-   "d": 12.12
+   "h": 0.45,
+   "a": 7.117,
+   "b": 15.267,
+   "c": 20.084,
+   "d": 25.917
   },
   "captions": [
    {
-    "text": "Smoker's palate is white, with red dots.",
-    "start": 0.446,
-    "end": 3.121
+    "text": "Smoker's palate is white, with red dots. And the classic question is: what are those dots? They're the openings of accessory salivary glands. They stand out, because the mucosa around them has turned white.",
+    "start": 0.45,
+    "end": 14.616666666666667
    },
    {
-    "text": "Those dots are the openings of accessory salivary glands.",
-    "start": 3.121,
-    "end": 6.371
+    "text": "The cause is probably the heat, more than the chemicals.",
+    "start": 15.267,
+    "end": 19.433666666666667
    },
    {
-    "text": "The cause is probably heat, more than chemicals.",
-    "start": 6.371,
-    "end": 8.812
-   },
-   {
-    "text": "Smoker's keratosis may regress after quitting.",
-    "start": 9.195,
-    "end": 12.12
-   },
-   {
-    "text": "If a patch under the tongue stays, it's leukoplakia, and it must be biopsied.",
-    "start": 12.12,
-    "end": 16.059
+    "text": "Smoker's keratosis is different. It's a white patch, that may go away after quitting. But if a patch under the tongue stays, it's leukoplakia, and it must be biopsied.",
+    "start": 20.084,
+    "end": 32.16733333333333
    }
   ]
  },
  "trauma": {
-  "hash": "a26b206f165d",
-  "seconds": 21.57,
+  "hash": "mock",
+  "seconds": 36.149,
   "cues": {
-   "h": 0.407,
-   "a": 2.682,
-   "a2": 7.932,
-   "b": 11.68,
-   "b2": 14.93,
-   "b3": 16.93
+   "h": 0.45,
+   "a": 2.117,
+   "a2": 10.033,
+   "b": 15.683,
+   "b2": 24.85,
+   "b3": 28.416
   },
   "captions": [
    {
-    "text": "Family six: mechanical trauma.",
-    "start": 0.407,
-    "end": 2.682
+    "text": "Family six: mechanical trauma. Morsicatio means chewing your own cheek, or lip, without noticing. The surface looks shredded, but there are no ulcers. It's three times more common in women, and it only needs reassurance.",
+    "start": 0.45,
+    "end": 15.033333333333333
    },
    {
-    "text": "Morsicatio is habitual cheek or lip chewing.",
-    "start": 2.682,
-    "end": 5.532
+    "text": "Frictional hyperkeratosis is like a callus on your hand. Constant rubbing makes extra keratin. So it's white, with no red at all, often on a ridge with no teeth.",
+    "start": 15.683,
+    "end": 27.766333333333336
    },
    {
-    "text": "The surface looks shredded, without ulcers.",
-    "start": 5.532,
-    "end": 7.932
-   },
-   {
-    "text": "It's three times more common in women, and it needs only reassurance.",
-    "start": 7.932,
-    "end": 11.308
-   },
-   {
-    "text": "Frictional hyperkeratosis is white, with no red at all, often on an edentulous ridge.",
-    "start": 11.68,
-    "end": 16.93
-   },
-   {
-    "text": "Remove the friction, and wait for it to clear.",
-    "start": 16.93,
-    "end": 19.38
-   },
-   {
-    "text": "That's how you tell it from leukoplakia.",
-    "start": 19.38,
-    "end": 21.02
+    "text": "And how do you tell it from leukoplakia? Remove the friction, and wait. Friction heals. Leukoplakia stays.",
+    "start": 28.416,
+    "end": 35.49933333333333
    }
   ]
  },
  "geographic": {
-  "hash": "c439b10202fb",
-  "seconds": 15.797,
+  "hash": "mock",
+  "seconds": 25.917,
   "cues": {
-   "h": 0.4,
-   "a": 3.2,
-   "b": 7.15,
-   "c": 9.925,
-   "d": 13.525
+   "h": 0.45,
+   "a": 6.283,
+   "b": 15.267,
+   "c": 18.6,
+   "d": 23.184
   },
   "captions": [
    {
-    "text": "Family seven: the other lesions, all benign.",
-    "start": 0.4,
-    "end": 3.2
+    "text": "Family seven: the others. And you can relax, because all of these are benign! Geographic tongue has red patches, with a white border. And it moves! That's why it's also called benign migratory glossitis.",
+    "start": 0.45,
+    "end": 14.616666666666667
    },
    {
-    "text": "Geographic tongue has red patches with a white border, and it migrates.",
-    "start": 3.2,
-    "end": 7.15
-   },
-   {
-    "text": "The red areas have lost their filiform papillae.",
-    "start": 7.15,
-    "end": 9.925
-   },
-   {
-    "text": "It gets worse with stress, and it's linked to pustular psoriasis.",
-    "start": 9.925,
-    "end": 13.525
-   },
-   {
-    "text": "No special treatment is required.",
-    "start": 13.525,
-    "end": 15.247
+    "text": "The red areas have lost their filiform papillae. It gets worse with stress, and it's linked to pustular psoriasis. It needs no special treatment.",
+    "start": 15.267,
+    "end": 25.267
    }
   ]
  },
  "leukoedema": {
-  "hash": "58ddc4318b4a",
-  "seconds": 8.136,
+  "hash": "mock",
+  "seconds": 17.35,
   "cues": {
-   "h": 0.411,
-   "a": 3.486,
-   "b": 5.511
+   "h": 0.45,
+   "a": 5.033,
+   "b": 12.533
   },
   "captions": [
    {
-    "text": "Leukoedema is a white veil, often on both cheeks.",
-    "start": 0.411,
-    "end": 3.486
-   },
-   {
-    "text": "Stretch the mucosa, and it fades.",
-    "start": 3.486,
-    "end": 5.511
-   },
-   {
-    "text": "It's a normal variant, and needs no treatment.",
-    "start": 5.511,
-    "end": 7.586
+    "text": "Leukoedema looks like a thin white veil, often on both cheeks. And there's a simple test. Stretch the mucosa, and the white fades. Let go, and it comes back. It's just a normal variant, so it needs no treatment.",
+    "start": 0.45,
+    "end": 16.700000000000003
    }
   ]
  },
  "wsn": {
-  "hash": "5634eb6d2dce",
-  "seconds": 10.645,
+  "hash": "mock",
+  "seconds": 13.6,
   "cues": {
-   "h": 0.404,
-   "a": 3.904,
-   "b": 7.204,
-   "c": 9.004
+   "h": 0.45,
+   "a": 4.2,
+   "b": 9.2,
+   "c": 11.283
   },
   "captions": [
    {
-    "text": "White sponge nevus is inherited, autosomal dominant.",
-    "start": 0.404,
-    "end": 3.904
-   },
-   {
-    "text": "The mutation is in keratin four and keratin thirteen.",
-    "start": 3.904,
-    "end": 7.204
-   },
-   {
-    "text": "It usually starts in adolescence, and it's totally benign.",
-    "start": 7.204,
-    "end": 10.095
+    "text": "White sponge nevus is inherited, and it's autosomal dominant. The mutation is in the genes for keratin four, and keratin thirteen. It usually appears in adolescence, and it's totally benign.",
+    "start": 0.45,
+    "end": 12.95
    }
   ]
  },
  "hairy": {
-  "hash": "5359f0c2036a",
-  "seconds": 16.074,
+  "hash": "mock",
+  "seconds": 25.083,
   "cues": {
-   "h": 0.41,
-   "a": 5.31,
-   "b": 7.46,
-   "c": 12.085
+   "h": 0.45,
+   "a": 7.95,
+   "b": 12.35,
+   "c": 19.433
   },
   "captions": [
    {
-    "text": "Hairy tongue means the filiform papillae don't shed, and grow longer than three millimeters, commonly on the posterior third.",
-    "start": 0.41,
-    "end": 7.46
+    "text": "Hairy tongue isn't really hair. The filiform papillae don't shed, so they keep growing, longer than three millimeters. It's common on the back third of the tongue.",
+    "start": 0.45,
+    "end": 11.7
    },
    {
-    "text": "Don't confuse it with hairy leukoplakia, which is viral, and on the lateral border.",
-    "start": 7.46,
-    "end": 12.085
-   },
-   {
-    "text": "Treat it by scraping the tongue, and removing the predisposing factors.",
-    "start": 12.085,
-    "end": 15.524
+    "text": "Don't confuse it with hairy leukoplakia. That one is a virus, on the side of the tongue. The treatment is simple. Scrape the tongue, and remove the predisposing factors.",
+    "start": 12.35,
+    "end": 24.433333333333334
    }
   ]
  },
  "tonguemap": {
-  "hash": "abc17ec1c578",
-  "seconds": 17.049,
+  "hash": "mock",
+  "seconds": 21.75,
   "cues": {
-   "h": 0.434,
-   "mrg": 3.284,
-   "hair": 7.859,
-   "ohl": 10.709,
-   "geo": 14.034
+   "h": 0.45,
+   "mrg": 5.867,
+   "hair": 10.867,
+   "ohl": 14.85,
+   "geo": 18.183
   },
   "captions": [
    {
-    "text": "Four tongue lesions get mixed up, so use the site.",
-    "start": 0.434,
-    "end": 3.284
+    "text": "Four tongue lesions are easy to mix up. So let the site decide. Red and oval, in the center, at the back: median rhomboid glossitis. Long papillae, on the back third: hairy tongue.",
+    "start": 0.45,
+    "end": 14.200000000000001
    },
    {
-    "text": "Center of the posterior dorsum, red and oval: median rhomboid glossitis.",
-    "start": 3.284,
-    "end": 7.859
-   },
-   {
-    "text": "Posterior third, long papillae: hairy tongue.",
-    "start": 7.859,
-    "end": 10.709
-   },
-   {
-    "text": "Lateral border, white corrugations: hairy leukoplakia.",
-    "start": 10.709,
-    "end": 14.034
-   },
-   {
-    "text": "Red patches that keep moving: geographic tongue.",
-    "start": 14.034,
-    "end": 16.499
+    "text": "White vertical lines, on the side: hairy leukoplakia. Red patches that keep moving: geographic tongue.",
+    "start": 14.85,
+    "end": 21.1
    }
   ]
  },
  "quiz4": {
-  "hash": "aea31ce741a0",
-  "seconds": 22.884,
+  "hash": "mock",
+  "seconds": 33.684,
   "cues": {
-   "q1": 0.393,
-   "w1": 5.455,
-   "a1": 9.57,
-   "g1": 10.717,
-   "q2": 11.561,
-   "w2": 14.793,
-   "a2": 19.843
+   "q1": 0.45,
+   "w1": 9.85,
+   "a1": 13.85,
+   "g1": 18.25,
+   "q2": 19.05,
+   "w2": 23.867,
+   "a2": 28.867
   },
   "captions": [
    {
-    "text": "Question nine.",
-    "start": 0.393,
-    "end": 1.318
+    "text": "Last two questions. Question nine. A white veil on both cheeks, that fades when you stretch the mucosa. What is it?",
+    "start": 0.45,
+    "end": 9.2
    },
    {
-    "text": "A white veil on both cheeks, that fades when you stretch the mucosa.",
-    "start": 1.318,
-    "end": 4.743
+    "text": "It's C, leukoedema. The stretch test gives it away.",
+    "start": 13.85,
+    "end": 17.6
    },
    {
-    "text": "What is it?",
-    "start": 4.743,
-    "end": 5.155
+    "text": "Question ten. In smoker's palate, what are the red dots?",
+    "start": 19.05,
+    "end": 23.21666666666667
    },
    {
-    "text": "C, leukoedema.",
-    "start": 9.57,
-    "end": 10.417
-   },
-   {
-    "text": "Question ten.",
-    "start": 11.561,
-    "end": 12.586
-   },
-   {
-    "text": "In smoker's palate, what are the red dots?",
-    "start": 12.586,
-    "end": 14.493
-   },
-   {
-    "text": "D, the openings of accessory salivary glands.",
-    "start": 19.843,
-    "end": 22.334
+    "text": "The answer is D, the openings of accessory salivary glands.",
+    "start": 28.867,
+    "end": 33.03366666666667
    }
   ]
  },
  "numbers": {
-  "hash": "787cbf809feb",
-  "seconds": 20.473,
+  "hash": "mock",
+  "seconds": 21.75,
   "cues": {
-   "h": 0.419,
-   "n1": 2.919,
-   "n2": 5.269,
-   "n3": 8.019,
-   "n4": 10.944,
-   "n5": 13.594,
-   "n6": 16.244,
-   "n7": 18.044
+   "h": 0.45,
+   "n1": 4.2,
+   "n2": 6.7,
+   "n3": 8.367,
+   "n4": 11.933,
+   "n5": 15.266,
+   "n6": 17.766,
+   "n7": 19.016
   },
   "captions": [
    {
-    "text": "Now a fast recap.",
-    "start": 0.419,
-    "end": 1.744
+    "text": "Now, a recap of both parts. First, the numbers. Biopsy, after two weeks without healing. Erythroplakia: ninety-one percent carcinoma. Submucous fibrosis: eight percent in ten years.",
+    "start": 0.45,
+    "end": 11.283333333333335
    },
    {
-    "text": "First, the numbers.",
-    "start": 1.744,
-    "end": 2.919
-   },
-   {
-    "text": "Biopsy after two weeks without healing.",
-    "start": 2.919,
-    "end": 5.269
-   },
-   {
-    "text": "Erythroplakia: ninety-one percent carcinoma.",
-    "start": 5.269,
-    "end": 8.019
-   },
-   {
-    "text": "Submucous fibrosis: eight percent in ten years.",
-    "start": 8.019,
-    "end": 10.944
-   },
-   {
-    "text": "Lichen planus: up to one point three percent.",
-    "start": 10.944,
-    "end": 13.594
-   },
-   {
-    "text": "Replace the filling: ninety percent improve.",
-    "start": 13.594,
-    "end": 16.244
-   },
-   {
-    "text": "Lupus: four criteria.",
-    "start": 16.244,
-    "end": 18.044
-   },
-   {
-    "text": "Hairy tongue: over three millimeters.",
-    "start": 18.044,
-    "end": 19.923
+    "text": "Lichen planus: up to one point three percent. Replace the filling: ninety percent improve. Lupus: four criteria. Hairy tongue: over three millimeters.",
+    "start": 11.933,
+    "end": 21.099666666666668
    }
   ]
  },
  "clues": {
-  "hash": "89e91345bb87",
-  "seconds": 19.403,
+  "hash": "mock",
+  "seconds": 16.75,
   "cues": {
-   "h": 0.425,
-   "c1": 1.775,
-   "c2": 4.725,
-   "c3": 6.8,
-   "c4": 9.225,
-   "c5": 11.675,
-   "c6": 13.8,
-   "c7": 15.575,
-   "c8": 17.15
+   "h": 0.45,
+   "c1": 2.117,
+   "c2": 4.2,
+   "c3": 5.867,
+   "c4": 7.533,
+   "c5": 9.85,
+   "c6": 11.517,
+   "c7": 13.183,
+   "c8": 14.433
   },
   "captions": [
    {
-    "text": "Next, the clue words.",
-    "start": 0.425,
-    "end": 1.775
+    "text": "Next, the clue words. Diffuse red border: erythematous candidiasis. Sharp red border: erythroplakia. Vertical corrugations: hairy leukoplakia. Fibrous bands: submucous fibrosis.",
+    "start": 0.45,
+    "end": 9.200000000000001
    },
    {
-    "text": "Diffuse red border: erythematous candidiasis.",
-    "start": 1.775,
-    "end": 4.725
-   },
-   {
-    "text": "Sharp red border: erythroplakia.",
-    "start": 4.725,
-    "end": 6.8
-   },
-   {
-    "text": "Vertical corrugations: hairy leukoplakia.",
-    "start": 6.8,
-    "end": 9.225
-   },
-   {
-    "text": "Fibrous bands: submucous fibrosis.",
-    "start": 9.225,
-    "end": 11.675
-   },
-   {
-    "text": "Wickham's striae: lichen planus.",
-    "start": 11.675,
-    "end": 13.8
-   },
-   {
-    "text": "Peels when rubbed: pemphigoid.",
-    "start": 13.8,
-    "end": 15.575
-   },
-   {
-    "text": "Brush border: lupus.",
-    "start": 15.575,
-    "end": 17.15
-   },
-   {
-    "text": "Fades when stretched: leukoedema.",
-    "start": 17.15,
-    "end": 18.853
+    "text": "Wickham's striae: lichen planus. Peels when rubbed: pemphigoid. Brush border: lupus. Fades when stretched: leukoedema.",
+    "start": 9.85,
+    "end": 16.099999999999998
    }
   ]
  },
  "risk": {
-  "hash": "61ba226d4300",
-  "seconds": 18.749,
+  "hash": "mock",
+  "seconds": 16.333,
   "cues": {
-   "h": 0.421,
-   "a": 2.046,
-   "b": 5.721,
-   "c": 10.521,
-   "d": 12.296
+   "h": 0.45,
+   "a": 2.95,
+   "b": 5.45,
+   "c": 9.433,
+   "d": 10.683
   },
   "captions": [
    {
-    "text": "Finally, cancer risk.",
-    "start": 0.421,
-    "end": 2.046
+    "text": "Finally, which ones can become cancer? Highest: erythroplakia, and proliferative verrucous leukoplakia. Definite: leukoplakia, chronic plaque-type candidiasis, and submucous fibrosis.",
+    "start": 0.45,
+    "end": 8.783333333333333
    },
    {
-    "text": "Highest: erythroplakia, and proliferative verrucous leukoplakia.",
-    "start": 2.046,
-    "end": 5.721
-   },
-   {
-    "text": "Definite: leukoplakia, chronic plaque-type candidiasis, and submucous fibrosis.",
-    "start": 5.721,
-    "end": 10.521
-   },
-   {
-    "text": "Small: lichen planus.",
-    "start": 10.521,
-    "end": 12.296
-   },
-   {
-    "text": "And none: hairy leukoplakia, leukoedema, white sponge nevus, morsicatio, and frictional hyperkeratosis.",
-    "start": 12.296,
-    "end": 18.199
+    "text": "Small: lichen planus. And none: hairy leukoplakia, leukoedema, white sponge nevus, morsicatio, and frictional hyperkeratosis.",
+    "start": 9.433,
+    "end": 15.683
    }
   ]
  },
  "outro": {
-  "hash": "efeaa2172121",
-  "seconds": 5.92,
+  "hash": "mock",
+  "seconds": 9.85,
   "cues": {
-   "h": 0.393,
-   "a": 2.018
+   "h": 0.45,
+   "a": 2.533
   },
   "captions": [
    {
-    "text": "That's all seven families.",
-    "start": 0.393,
-    "end": 2.018
-   },
-   {
-    "text": "Come back to the ten questions the day before your exam.",
-    "start": 2.018,
-    "end": 4.893
-   },
-   {
-    "text": "Good luck!",
-    "start": 4.893,
-    "end": 5.37
+    "text": "And that's all seven families! Come back to the ten questions the day before your exam. You've got this. Good luck!",
+    "start": 0.45,
+    "end": 9.200000000000001
    }
   ]
  }

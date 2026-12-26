@@ -11,3 +11,4 @@ public/lecture
 # Voice model files, see narration/build_voice.py
 narration/models
 __pycache__
+narration/takes

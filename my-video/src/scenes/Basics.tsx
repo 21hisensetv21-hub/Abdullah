@@ -1,12 +1,12 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
-import { Cue, useProgress } from "../kit/motion";
+import { Cue, Phase, useProgress } from "../kit/motion";
 import { Epithelium, FromAbove } from "../kit/Epithelium";
-import { FAMILIES, K, Page, Swatch, Title } from "../kit/parts";
+import { FAMILIES, K, Page, Swatch, Tip, Title } from "../kit/parts";
 import { C, DISPLAY } from "../theme";
 import { useAt } from "../timing";
 
-export const Intro: React.FC = () => {
+const Opening: React.FC<{ part: number; lines: [string, string, string] }> = ({ part, lines }) => {
   const split = useProgress("start", 34);
   return (
     <Page>
@@ -20,14 +20,20 @@ export const Intro: React.FC = () => {
       <div style={{ position: "absolute", left: 120, top: 470, fontSize: 64, fontWeight: 600, color: C.white, width: 700, lineHeight: 1.1 }}>
         <Cue at="t">lesions of the oral mucosa</Cue>
       </div>
+      <div style={{ position: "absolute", left: 120, bottom: 110, fontFamily: DISPLAY, fontWeight: 780, fontSize: 120, letterSpacing: "-0.03em", color: C.white }}>
+        <Cue at="a">Part {part}</Cue>
+      </div>
       <div style={{ position: "absolute", right: 110, top: 560, width: 760, fontSize: 46, lineHeight: 1.5, textAlign: "right" }}>
-        <Cue at="a">Lectures 1, 2 and 3</Cue>
-        <Cue at="b">Seven families of lesions</Cue>
-        <Cue at="c">Ten practice questions</Cue>
+        <Cue at="a">{lines[0]}</Cue>
+        <Cue at="b">{lines[1]}</Cue>
+        <Cue at="c">{lines[2]}</Cue>
       </div>
     </Page>
   );
 };
+
+export const Intro: React.FC = () => <Opening part={1} lines={["Infections and potentially malignant disorders", "The reason behind each fact", "Five practice questions"]} />;
+export const Intro2: React.FC = () => <Opening part={2} lines={["Five more families, starting with immune diseases", "The reason behind each fact", "Five practice questions and a recap"]} />;
 
 const Mechanism: React.FC<{ at: string; name: string; how: string; active: boolean }> = ({ at, name, how, active }) => (
   <Cue at={at} style={{ borderBottom: `2px solid ${C.line}`, padding: "13px 0" }}>
@@ -69,7 +75,7 @@ export const Layers: React.FC = () => {
   return (
     <Page>
       <div style={{ position: "absolute", left: 96, top: 76, width: 1000 }}>
-        <Title size={84}>{f < at("w") ? "The epithelium, deep to superficial" : "Why it looks white"}</Title>
+        <Title size={84}>{f < at("basale") ? "Why white, or red?" : f < at("w") ? "The epithelium, deep to superficial" : "Why it looks white"}</Title>
       </div>
       <Epithelium
         highlight={highlight}
@@ -81,7 +87,18 @@ export const Layers: React.FC = () => {
         style={{ position: "absolute", left: 96, top: 300, width: 960, height: 640 }}
       />
       <div style={{ position: "absolute", left: 1130, right: 96, top: 300 }}>
-        {f < at("w") ? (
+        {f < at("basale") ? (
+          <>
+            <Cue at="h2" style={{ position: "absolute", top: 90 }}>
+              <div style={{ fontSize: 60, fontWeight: 750 }}>The epithelium</div>
+              <div style={{ fontSize: 48, color: C.soft }}>works like a curtain</div>
+            </Cue>
+            <Cue at="h3" style={{ position: "absolute", top: 440 }}>
+              <div style={{ fontSize: 60, fontWeight: 750, color: C.blood }}>Blood vessels</div>
+              <div style={{ fontSize: 48, color: C.soft }}>show through from behind</div>
+            </Cue>
+          </>
+        ) : f < at("w") ? (
           LAYERS.map(([id, name, alias]) => (
             <Cue key={id} at={id} style={{ marginBottom: 34 }}>
               <div style={{ fontSize: 52, fontWeight: 750, color: layer === id ? C.blood : C.ink }}>{name}</div>
@@ -128,6 +145,9 @@ export const WhyRed: React.FC = () => {
         <Mechanism at="r3" active={now === "r3"} name="Vascularization" how="more vessels, or dilated vessels" />
         <Mechanism at="r4" active={now === "r4"} name="Possible malignancy" how="less keratin, proliferating cells" />
       </div>
+      <Tip at="r5" style={{ position: "absolute", left: 96, right: 96, top: 956, padding: "20px 34px", fontSize: 46, textAlign: "center" }}>
+        A red patch can be <b>a sign of malignancy</b>. Never ignore red.
+      </Tip>
     </Page>
   );
 };
@@ -145,7 +165,9 @@ const MAP: string[] = [
 export const FamilyMap: React.FC = () => (
   <Page>
     <div style={{ position: "absolute", left: 96, top: 70 }}>
-      <Title at="h" size={84}>Seven families</Title>
+      <Title at="h" size={84}>
+        Seven families
+      </Title>
     </div>
     <div style={{ position: "absolute", left: 96, right: 96, top: 196 }}>
       {MAP.map((lesions, i) => (
@@ -182,6 +204,49 @@ export const Numbers: React.FC = () => (
         </Cue>
       ))}
     </div>
+  </Page>
+);
+
+const RECAP: [string, "red" | "white" | "both" | null, string, string][] = [
+  ["c1", "red", "Fuzzy red border", "Erythematous candidiasis"],
+  ["c2", "red", "Sharp red border", "Erythroplakia"],
+  ["c3", "white", "Wipes off", "Thrush"],
+  ["c4", "white", "Vertical lines, side of the tongue", "Hairy leukoplakia"],
+  ["c5", "white", "Fibrous bands", "Submucous fibrosis"],
+  ["c6", null, "Not healed in two weeks", "Take a biopsy"],
+];
+
+/** The end of part 1. */
+export const Recap1: React.FC = () => (
+  <Page>
+    <Phase from="start" to="z">
+      <div style={{ position: "absolute", left: 96, top: 76 }}>
+        <Title at="h" size={96}>
+          Part 1 in six lines
+        </Title>
+      </div>
+      <div style={{ position: "absolute", left: 96, right: 96, top: 236 }}>
+        {RECAP.map(([at, color, clue, dx]) => (
+          <Cue key={at} at={at} style={{ display: "flex", alignItems: "center", height: 126, borderTop: `2px solid ${C.line}` }}>
+            <div style={{ width: 900, fontSize: 48 }}>
+              {color ? <Swatch kind={color} /> : null}
+              {clue}
+            </div>
+            <div style={{ fontSize: 54, fontWeight: 750, color: C.blood }}>{dx}</div>
+          </Cue>
+        ))}
+      </div>
+    </Phase>
+    <Phase from="z" to="end!" background={C.blood}>
+      <div style={{ position: "absolute", left: 120, top: 330, color: C.white }}>
+        <Title at="z" size={190}>
+          Next: part 2
+        </Title>
+        <Cue at="z" style={{ fontSize: 56, marginTop: 50, width: 1300 }}>
+          Lichen planus, lupus, allergic and toxic reactions, trauma, and the benign ones
+        </Cue>
+      </div>
+    </Phase>
   </Page>
 );
 
@@ -231,7 +296,14 @@ export const Risk: React.FC = () => (
       <Band at="a" height={222} level="Highest" items="Erythroplakia, proliferative verrucous leukoplakia" background={C.deep} color={C.white} />
       <Band at="b" height={222} level="Definite" items="Leukoplakia (up to 20% over 30 years), chronic plaque-type candidiasis, submucous fibrosis" background={C.blood} color={C.white} />
       <Band at="c" height={186} level="Small" items="Oral lichen planus (0.03 to 1.3%)" background={C.blush} color={C.ink} />
-      <Band at="d" height={260} level="None" items="Hairy leukoplakia, median rhomboid glossitis, leukoedema, white sponge nevus, morsicatio, frictional hyperkeratosis" background={C.white} color={C.ink} />
+      <Band
+        at="d"
+        height={260}
+        level="None"
+        items="Hairy leukoplakia, median rhomboid glossitis, leukoedema, white sponge nevus, morsicatio, frictional hyperkeratosis"
+        background={C.white}
+        color={C.ink}
+      />
     </div>
   </Page>
 );

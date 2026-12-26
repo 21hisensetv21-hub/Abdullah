@@ -1,199 +1,260 @@
-# Narration for the study video.
+# Narration for the two study videos.
+#   # PART n      starts a video
 #   ## id          starts a scene
 #   {cue}          marks the moment something appears on screen
 #   [wait 5 name]  silence in seconds; its start becomes a cue
+# One line is read in one breath, so keep a line under about 45 words.
+
+# PART 1
 
 ## intro
-{t}Red and white lesions of the oral mucosa. Three lectures, in one revision video.
-{a}We'll take the seven families in order, {b}focus on the facts that suit exam questions, {c}and stop for ten practice questions. Pause if you need more time.
+{t}Red and white lesions of the oral mucosa. {a}This is part one. We'll cover the first two families: infections, and the potentially malignant disorders.
+{b}I'll explain why each thing happens, because a reason is much easier to remember than a list. {c}And we'll stop for five practice questions. Let's go!
 
 ## layers
-{h}First, why does a lesion look white, or red? Start with the epithelium, from deep to superficial. {basale}Stratum basale, {spinosum}spinosum, {granulosum}granulosum, {corneum}corneum.
-{w}It looks white when something hides the blood underneath.
-{w1}More keratin on top: hyperkeratosis. {w2}A thicker stratum spinosum: acanthosis. {w3}Fluid inside the epithelium: leukoedema. {w4}Microbes forming a pseudomembrane. {w5}Or fibrosis under the epithelium, with fewer blood vessels.
+{h}Let's start with one simple question. Why does a lesion look white, or red? {h2}Think of the epithelium as a curtain, {h3}hanging in front of blood vessels.
+It has four layers. From deep to superficial: {basale}stratum basale, {spinosum}spinosum, {granulosum}granulosum, {corneum}and corneum.
+{w}Make that curtain thicker, and less red shows through. So the lesion looks white. That can happen in five ways.
+{w1}Extra keratin on top, called hyperkeratosis. {w2}A thicker stratum spinosum, called acanthosis. {w3}Fluid inside the epithelium, as in leukoedema.
+{w4}Microbes can also cover the surface with a pseudomembrane. {w5}And fibrosis under the epithelium leaves fewer blood vessels, so the tissue looks pale.
 
 ## whyred
-{h}It looks red when the blood shows through.
-{r1}Thin epithelium: atrophy. {r2}A lost surface: erosion. {r3}More vessels, or wider vessels. {r4}And less keratin with cells multiplying, which can mean malignancy.
+{h}Red is the opposite. Now the curtain is thin, or there's more blood behind it.
+{r1}The epithelium can be thin. That's atrophy. {r2}The surface can be lost. That's erosion. {r3}There can be more vessels, or wider vessels, as in inflammation.
+{r4}And here's the dangerous one. When cells multiply fast, they may make less keratin. {r5}So a red patch can be a sign of malignancy. That's why we never ignore red!
 
 ## map
-{h}The lectures sort every lesion into seven families. {f1}Infections. {f2}Potentially malignant disorders. {f3}Immunopathologic diseases. {f4}Allergic reactions. {f5}Toxic reactions. {f6}Mechanical trauma. {f7}And other red and white lesions.
-{end}Learn who belongs where. It's an easy mark.
+{h}The lectures sort every lesion into seven families. {f1}Infections. {f2}Potentially malignant disorders. {f3}Immunopathologic diseases. {f4}Allergic reactions.
+{f5}Toxic reactions. {f6}Mechanical trauma. {f7}And finally, other red and white lesions. {end}Learn who belongs to which family. It's an easy mark!
 
 ## candida
-{h}Family one: infections. Oral candidiasis is the most prevalent opportunistic infection of the oral mucosa.
-{a}Candida albicans is a normal commensal of the mouth. It's a weak pathogen, so it affects {b1}the very young, {b2}the very old, {b3}and the very sick.
-{c}To invade, it must first adhere to the epithelium. Then its lipases help it get inside.
-{l}Local risk factors include dentures, smoking, steroid inhalers, and poor saliva. {g}General factors include immunosuppression, chemotherapy, diabetes, and systemic antibiotics.
-{p}Primary candidiasis stays in and around the mouth. {s}Secondary candidiasis comes with systemic mucocutaneous disease.
+{h}Family one: infections. And the star is oral candidiasis, the most prevalent opportunistic infection of the oral mucosa.
+{a}Candida albicans normally lives in the mouth. It's a weak pathogen, so a healthy body handles it easily. It needs a weak host.
+{b1}The very young, {b2}the very old, {b3}and the very sick.
+{c}How does it invade? First, it has to stick. That's adhesion. Then it makes enzymes called lipases, which help it get into the cells.
+{l}What gives it a chance? Locally, think of anything that changes the mouth. Dentures, smoking, steroid inhalers, and a dry mouth.
+{g}Generally, think of anything that weakens the body, or its normal flora. Immunosuppression, chemotherapy, diabetes, and systemic antibiotics.
+{p}One more definition. Primary candidiasis stays in and around the mouth. {s}Secondary candidiasis comes with disease of the skin, and other mucous membranes.
 
 ## thrush
-{h}Pseudomembranous candidiasis, or thrush, is the classic acute form. {a}White plaques, loosely attached, {b}in patients taking antibiotics or immunosuppressants.
+{h}Let's start with the famous one. Thrush. Its full name is pseudomembranous candidiasis, and that long name actually tells you what you'll see.
+{m}Pseudo means false. So this is a false membrane. {a}It's just dead cells, fungus, and neutrophils, sitting on top of the mucosa. {w}It's only loosely attached, so you can wipe it away.
+{n}Now, who gets it? {n1}Remember, Candida already lives in the mouth. {n2}Bacteria, and {n3}the immune system, keep it under control.
+But {b1}give the patient antibiotics, and many of those bacteria die. {b2}Give immunosuppressants, and the defence is weak. {b3}Either way, Candida takes over!
 
 ## erythematous
-{h}Erythematous candidiasis is red. {a}Look at the palate and the dorsum of the tongue, {b}in patients using steroid inhalers. {c}Here's the trap. Its border is diffuse. {d}Erythroplakia usually has a sharp border.
+{h}The next form looks completely different. This time, there's no white. It's just red. That's erythematous candidiasis.
+{a}You'll usually find it on the palate, or on the top of the tongue. {b}And in the exam, watch for a patient who uses a steroid inhaler. Why? Because some of that steroid lands on the mucosa, and weakens the defence right there.
+{c}Now, here's the trap. Erythroplakia is red too, and that one can be cancer! So, how do you tell them apart?
+{c3}Look at the edge. In candidiasis, the border is diffuse. It fades slowly into the normal tissue. {d}In erythroplakia, the border is usually sharp, as if someone drew a line around it.
+{e}So remember this. Fuzzy edge, think fungus. Sharp edge, think danger.
 
 ## plaque
-{h}Chronic plaque-type candidiasis replaces the old name, candidal leukoplakia. {a}This white plaque cannot be removed, {b}it can look identical to leukoplakia, {c}and it's associated with dysplasia and malignant transformation.
+{h}Next, chronic plaque-type candidiasis. The old name was candidal leukoplakia, and that name is a good clue.
+{a}It's a white plaque, but this time, you can't wipe it off. {b}So it can look exactly like leukoplakia. {c}It's also linked with dysplasia, and with malignant transformation. So this one needs a biopsy.
+{e}Here's a quick test. White, and it wipes off? Think thrush. White, and it stays? Think plaque-type candidiasis, or leukoplakia.
 
 ## denture
-{h}Denture stomatitis has three types. {t1}Type one: small red spots, from denture trauma. {t2}Type two: redness over most of the denture-covered mucosa. {t3}Type three: the same redness, plus a granular surface.
-{n}It affects nearly seventy percent of complete denture wearers.
+{h}Now, denture stomatitis. {n}Nearly seventy percent of complete denture wearers have it. {n2}Why so many? The denture covers the mucosa like a lid. It traps dead cells, and saliva can't wash the yeast away.
+There are three types, and they get worse step by step. {t1}Type one: small red spots, from denture trauma.
+{t2}Type two: the redness spreads over most of the covered mucosa. {t3}Type three: the same redness, plus a granular, bumpy surface.
 
 ## cheilitis
-{h}Angular cheilitis means infected fissures at the corners of the mouth. {a}Remember two organisms: Candida albicans, and Staphylococcus aureus. {b}And three associations: vitamin B twelve deficiency, iron deficiency, and loss of vertical dimension.
+{h}Angular cheilitis means infected cracks at the corners of the mouth. {a}Two organisms work together here. Candida albicans, and Staphylococcus aureus. Remember that pair, because it decides the treatment.
+{b}Then, three associations. Vitamin B twelve deficiency, iron deficiency, and loss of vertical dimension. {c}When the bite collapses, the corners of the mouth fold, and a fold is a perfect place for infection.
 
 ## mrg
-{h}Median rhomboid glossitis is an oval red area, in the center of the posterior dorsum of the tongue. {a}The filiform papillae have atrophied. {b}A matching red patch on the palate is called a kissing lesion. {c}It's asymptomatic, and it does not increase cancer risk.
+{h}Median rhomboid glossitis is easy to recognise by its site. It's an oval red area, in the center of the tongue, at the back. {a}It's red because the filiform papillae have atrophied.
+{b}Sometimes the palate has a matching red patch, right where the tongue touches it. That's called a kissing lesion! {c}It causes no symptoms, and it does not increase cancer risk.
 
 ## hivcmc
-{h}More than ninety percent of AIDS patients have had oral candidiasis. {a}In chronic mucocutaneous candidiasis, the skin and nails are involved too. {b}The defect is in interleukin seventeen immunity, which depends on T helper seventeen cells.
+{h}Two special situations. First, HIV. More than ninety percent of AIDS patients have had oral candidiasis. {h2}It can even be a warning sign that AIDS is developing.
+{a}Second, chronic mucocutaneous candidiasis. Here, Candida also affects the skin, and the nails.
+{b}The problem is interleukin seventeen. Normally, T helper seventeen cells make it, and it protects the mucosa against Candida. When it's impaired, that protection is lost.
 
 ## candidadx
-{h}For diagnosis, {a}a smear shows hyphae. {b}Sabouraud agar grows the yeast. {c}Pagano-Levin agar tells the species apart. {d}For chronic plaque-type, you also need a biopsy with PAS stain, to find the fungus and check for dysplasia.
+{h}How do we prove it's Candida? Remember, it lives in healthy mouths too. So finding a few yeast cells proves nothing.
+{a}On a smear, look for hyphae. Those long threads usually mean infection. {b}Next, culture. Sabouraud agar grows the yeast. {c}Pagano-Levin agar tells the species apart.
+{d}And for the plaque type, take a biopsy with PAS stain, to find the fungus inside the tissue, and to check for dysplasia. {e}So, Sabouraud grows it. Pagano-Levin names it.
 
 ## candidatx
-{h}For treatment, the first goal is always to remove the predisposing factor. {a}Clean the denture, and leave it out at night.
-{b}The first-choice drugs are polyenes: nystatin and amphotericin B. {c}Angular cheilitis gets topical miconazole, because it works on both organisms. {d}Type three denture stomatitis may need surgical excision.
-{t}Now, three drug traps. {t1}Azoles interact with warfarin, so bleeding increases. {t2}Fluconazole resistance develops in HIV, so use ketoconazole or itraconazole. {t3}And chlorhexidine counteracts nystatin.
+{h}Treatment. And the first step is not a drug. First, remove the cause. If the cause stays, the infection comes back.
+{a}With dentures, that means cleaning them, and taking them out at night. {b}Then, the drugs. The first choice is the polyenes: nystatin, and amphotericin B.
+{c}For angular cheilitis, use topical miconazole. Why? Because it works on both organisms, the Candida and the Staphylococcus. {d}And type three denture stomatitis may need surgery, because the microbes hide deep in the fissures.
+{t}Now, three drug traps. {t1}Azoles interact with warfarin, so the patient bleeds more. {t2}In HIV, Candida can become resistant to fluconazole. So use ketoconazole, or itraconazole.
+{t3}And chlorhexidine counteracts nystatin. So don't use them together.
 
 ## ohl
-{h}Oral hairy leukoplakia is strongly associated with Epstein-Barr virus, and low CD4 counts. {a}Look for white vertical corrugations on the lateral border of the tongue. {b}It's the second most common oral lesion in HIV, {c}but it is not pathognomonic for HIV. {d}It's usually asymptomatic, with no increased risk of cancer.
+{h}Last infection: oral hairy leukoplakia. This one isn't a fungus. It's a virus, Epstein-Barr, and it appears when CD4 cells are low. {a}Look for white vertical lines, called corrugations, on the side of the tongue.
+{b}It's the second most common oral lesion in HIV. {c}But be careful with one word: pathognomonic. It is not pathognomonic for HIV, because other immune problems can cause it too.
+{d}It usually has no symptoms, and no increased risk of cancer. So despite its name, it's not a true leukoplakia.
 
 ## quiz1
-{q1}Question one. A patient uses a steroid inhaler. The palate has a red area with a diffuse border. What is it?
+{q1}Time to test yourself! Question one. A patient uses a steroid inhaler. The palate has a red area, with a diffuse border. What is it?
 [wait 5 w1]
-{a1}B, erythematous candidiasis. Erythroplakia would have a sharp border.
+{a1}The answer is B, erythematous candidiasis. The inhaler, and the fuzzy border, give it away. Erythroplakia would have a sharp border.
 [wait 0.8 g1]
 {q2}Question two. Which medium tells Candida species apart?
 [wait 5 w2]
-{a2}C, Pagano-Levin agar. Sabouraud agar is for growing the yeast.
+{a2}It's C, Pagano-Levin agar. Sabouraud agar only grows the yeast.
 [wait 0.8 g2]
-{q3}Question three. Which statement about hairy leukoplakia is false?
-[wait 5.5 w3]
-{a3}D. It is not pathognomonic for HIV. Other immune deficiencies cause it too.
+{q3}Question three. Read this one carefully. Which statement about hairy leukoplakia is false?
+[wait 6 w3]
+{a3}The answer is D. It is not pathognomonic for HIV. The word false is easy to miss, so always read the question twice!
 
 ## leukoplakia
-{h}Family two: potentially malignant disorders. Here, exams want definitions and numbers.
-{a}Leukoplakia is a white plaque, and a diagnosis of exclusion. You name it only after ruling out every other known white lesion. {b}Prevalence is one point five to two point six percent, mostly after fifty, and more often in men.
-{c}Homogeneous leukoplakia is uniformly white. {d}Non-homogeneous is mixed red and white. It's also called speckled leukoplakia, or erythroleukoplakia, and it carries a higher risk.
+{h}Family two: the potentially malignant disorders. These are the lesions that can become cancer, so learn the definitions, and the numbers.
+{a}Leukoplakia is a white plaque, and a diagnosis of exclusion. What does that mean? {x}It means you rule out everything else first. {x1}Is it Candida? {x2}Is it friction? {x3}Is it lichen planus? {x4}If nothing explains it, then you call it leukoplakia.
+{b}It affects about two percent of people. It's mostly seen after fifty, and more often in men.
+{c}There are two types. Homogeneous is white all over. {d}Non-homogeneous is white mixed with red. It's also called speckled leukoplakia, or erythroleukoplakia. {e}And which one is more dangerous? The one with red in it.
 
 ## erythroplakia
-{h}Erythroplakia is a fiery red patch that can't be explained by any other disease. {a}It's rare, about zero point zero two to zero point one percent, and equal in men and women.
-{b}But it's far more dangerous. In one report, ninety-one percent showed invasive carcinoma or carcinoma in situ. {c}So a red lesion with no clear cause, that stays after two weeks, is considered cancer until a biopsy proves otherwise.
+{h}Now, the one you must never miss. Erythroplakia is a fiery red patch, that no other disease can explain. {a}It's rare, equal in men and women, and usually, it doesn't even hurt.
+{b}But look at this number. In one report, ninety-one percent of erythroplakias showed invasive carcinoma, or carcinoma in situ. Ninety-one percent!
+{c}So here's the rule. A red lesion with no clear cause, that's still there after two weeks, is considered cancer, until a biopsy proves otherwise.
+{d}Compare the two. Leukoplakia is common, and can sometimes become cancer. {d2}Erythroplakia is rare, but it's frequently a step before cancer.
 
 ## pvl
-{s}The high-risk sites are the floor of the mouth, and the lateral borders of the tongue.
-{h}Proliferative verrucous leukoplakia is the aggressive one. {a}Think of an older woman, with a spreading white lesion on the lower gingiva, that keeps coming back. {b}Histology may look benign, but the malignant potential is very high.
+{s}Where is the risk highest? Two sites: the floor of the mouth, and the lateral borders of the tongue.
+{h}There's also an aggressive form, called proliferative verrucous leukoplakia. The name describes it. Proliferative: it keeps spreading. Verrucous: it looks like a wart.
+{a}The typical patient is an older woman, with a white lesion on the lower gingiva, that keeps coming back. {b}And here's the trap. Under the microscope, it may look benign. But it behaves like a malignancy, and its malignant potential is very high.
 
 ## pmdtx
-{h}How do you manage a suspicious patch? {a}First, remove any possible cause, such as a sharp tooth. {b}If it hasn't healed in two weeks, take a biopsy. {c}Surgery is the treatment of choice.
-{d}But carcinoma is almost equally common with or without surgery. The reason is field cancerization: genetic damage in the normal-looking mucosa around the lesion.
-{e}Follow up every three months for the first year, {f}then every six months. {g}After five years without relapse, self-examination is reasonable.
+{h}So, your patient has a suspicious patch. What do you do? {a}Step one. Remove any possible cause, like a sharp tooth. {b}Step two. Give it two weeks. If it hasn't healed by then, take a biopsy. {c}Step three. Surgery is the treatment of choice.
+{d}But surgery doesn't end the story. Carcinoma is almost equally common, with or without surgery. How can that be?
+{d2}The answer is field cancerization. The mucosa around the lesion looks normal, but its genes are already damaged. {d3}So cancer can still start there, even after the lesion is gone.
+{e}That's why we follow up. Every three months in the first year, {f}then every six months. {g}After five years with no relapse, self-examination is reasonable.
 
 ## osf
-{h}Oral submucous fibrosis comes from areca nut. {a}Its alkaloid, arecoline, disturbs collagen metabolism, and the tissue becomes fibrous.
-{b}Learn the order. First, red lesions, sometimes with petechiae and vesicles. {c}Then, pale, marbled mucosa. {d}Then the most prominent feature: fibrous bands under thin epithelium. {e}The mouth can't open fully, and spicy food burns.
-{f}Stop the habit, and early lesions may regress. {g}Malignant transformation is about eight percent over ten years.
+{h}Oral submucous fibrosis comes from one habit: chewing areca nut. {a}It contains an alkaloid called arecoline. {a2}Arecoline makes the body build more collagen, and break down less. {a3}So the soft tissue slowly turns stiff.
+Learn the order, because it's a classic question. {b}First, red lesions, sometimes with petechiae and vesicles. {c}Then the mucosa turns pale, like marble. {d}Then the most prominent feature: fibrous bands, under a thin epithelium.
+{e}Now the symptoms make sense. The bands are stiff, so the mouth can't open fully. The epithelium is thin, so spicy food burns.
+{f}Treatment starts with stopping the habit. Then, early lesions may regress. {g}But about eight percent become malignant, over ten years.
 
 ## quiz2
-{q1}Question four. Which lesion is most likely to show carcinoma on biopsy?
+{q1}Two more questions. Question four. Which lesion is most likely to show carcinoma on biopsy?
 [wait 5 w1]
-{a1}A, erythroplakia. Ninety-one percent, in that report.
+{a1}It's A, erythroplakia. Remember that number: ninety-one percent.
 [wait 0.8 g1]
 {q2}Question five. What is the first sign of oral submucous fibrosis?
 [wait 5 w2]
-{a2}C, erythematous lesions. The fibrous bands come later.
+{a2}The answer is C, erythematous lesions. The fibrous bands are the most prominent sign, but they come later.
+
+## recap1
+{h}Let's finish part one with a quick recap. {c1}Fuzzy red border: erythematous candidiasis. {c2}Sharp red border: erythroplakia. {c3}White, and it wipes off: thrush.
+{c4}Vertical white lines on the side of the tongue: hairy leukoplakia. {c5}Fibrous bands: submucous fibrosis. {c6}Not healed in two weeks: take a biopsy.
+{z}That's part one! Take a short break, and I'll see you in part two.
+
+# PART 2
+
+## intro2
+{t}Welcome back! {a}This is part two of red and white lesions. We'll cover the last five families, starting with the immune diseases.
+{b}Same idea as before: understand the reason, and the facts will stick. {c}Then, five more questions, and a fast recap of everything.
 
 ## olpcause
-{h}Family three: immunopathologic diseases. The big one is oral lichen planus.
-{a}The cause is unknown, but the mechanism is cell-mediated. {b}CD8 T cells attack the basal cell layer. {c}Histology shows a band-like infiltrate under the epithelium, {d}and liquefaction degeneration of the basal cells.
-{e}It affects women more than men, usually after forty, with a mean onset at fifty-three. {f}It's associated with hepatitis C, and thyroid disease.
+{h}Family three: the immunopathologic diseases. And the big one is oral lichen planus. {a}We don't know what starts it. But we do know what happens. {b}The body's own CD8 T cells attack the basal cells of the epithelium.
+Keep that picture in mind, because it explains the histology. {c}The T cells gather under the epithelium, in a band. {d}And the basal cells they attack break down. That's called liquefaction degeneration.
+{e}Who gets it? More often women, usually after forty. The mean age of onset is fifty-three. {f}It's also associated with hepatitis C, and thyroid disease.
 
 ## olpforms
-{h}It's typically bilateral and symmetric, and the hallmark is Wickham's striae. {k}There are six clinical forms. {k1}Reticular, {k2}papular, {k3}plaque-like, {k4}erythematous, {k5}ulcerative, {k6}and bullous.
-{a}The first three are white, and usually asymptomatic. {b}Ulcerative is the most disabling. {c}Bullous is very unusual.
+{h}What will you see? Usually, lesions on both sides, nearly symmetric. And the hallmark: fine white lines, like lace, called Wickham's striae.
+{k}There are six clinical forms. {k1}Reticular, {k2}papular, {k3}plaque-like, {k4}erythematous, {k5}ulcerative, {k6}and bullous.
+{e}Why so many? It depends on how strong the inflammation is. {e1}Mild inflammation makes the epithelium build extra keratin, so it turns white. {e2}Strong inflammation destroys the epithelium, so it turns red, or ulcerates.
+{a}So the first three are white, and usually painless. {b}Ulcerative is the most disabling. {c}And bullous is very unusual.
 
 ## olpskin
-{h}Check the rest of the body. {a}About fifteen percent have skin lesions: itchy, flat-topped, on the trunk and flexor surfaces. {b}Twenty percent of women also have genital lesions. {c}New lesions after trauma are called the Koebner phenomenon.
+{h}Lichen planus isn't only in the mouth. {a}About fifteen percent of these patients have skin lesions. They're itchy and flat-topped, and they prefer the trunk, and the flexor surfaces.
+{b}Twenty percent of women also have genital lesions. {c}And if new lesions appear where the skin was scratched or injured, that's the Koebner phenomenon.
 
 ## olpdx
-{h}A clinical diagnosis needs striae or papules. {a}If the gingiva is only red, take a biopsy, as far as possible from the gingival pocket.
-{b}And know the look-alikes. {b1}If the epithelium peels off with gentle rubbing, that's Nikolsky's phenomenon, and it points to pemphigoid. {b2}A plaque with no striae or papules points to leukoplakia.
+{h}How do you make the diagnosis? You need to see striae, or papules. {a}But sometimes the gingiva is just red, with no striae at all. {a2}Then, take a biopsy. {a3}Take it as far as possible from the gingival pocket, because the pocket has its own inflammation, and that confuses the picture.
+{b}Now, two look-alikes. {b1}In pemphigoid, the epithelium peels off with gentle rubbing. That's Nikolsky's phenomenon. {b2}And a white plaque with no striae, and no papules, points to leukoplakia.
 
 ## olptx
-{h}Treatment goes in steps. {a}First line: topical steroids, such as clobetasol, as a rinse or a gel. {b}Second line: systemic steroids. {c}Third line: systemic immunosuppressants, like azathioprine.
-{d}Half of these lesions carry Candida, so you may need an antifungal first. {e}The cancer risk is small but real, up to one point three percent.
+{h}Treatment goes in steps, like a ladder. The immune system is the problem, so we calm it down. {a}First line: topical steroids, such as clobetasol, as a rinse, or a gel.
+{b}Second line: systemic steroids. {c}Third line: systemic immunosuppressants, like azathioprine.
+{d}But be careful. Half of these lesions also carry Candida, and steroids can make a fungal infection worse. So you may need an antifungal first. {e}And follow these patients up. The cancer risk is small, but real. Up to one point three percent.
 
 ## lichenoid
-{h}Three conditions copy lichen planus so well that even histology can't separate them. The history does.
-{a}A contact reaction is a delayed hypersensitivity, mostly to amalgam. {a2}The lesion sits where the filling touches. {a3}Replace that filling, and at least ninety percent are cured, or clearly improve.
-{b}A drug eruption can appear months after starting the drug. {b2}Stopping the drug is the most reliable test.
-{c}Graft versus host disease follows an allogeneic hematopoietic cell transplant. {c2}It's more widespread, often with dry mouth, and skin and liver involvement.
+{h}Now, three conditions that copy lichen planus. They look the same, even under the microscope. So how do you tell them apart? {h2}You ask the patient. The history gives the answer.
+{a}First, a contact reaction. It's a delayed allergy, mostly to amalgam. {a2}The clue is the place. The lesion sits exactly where the filling touches. {a3}Replace that filling, and at least ninety percent are cured, or clearly better.
+{b}Second, a drug reaction. This one is tricky, because it can appear months after starting the drug. {b2}The most reliable test is to stop the drug, and watch it heal. That can take several weeks.
+{c}Third, graft versus host disease. After a stem cell transplant, the donor's immune cells attack the patient's own tissues. {c2}So it's more widespread, often with a dry mouth, and skin and liver problems.
 
 ## lupus
-{h}Last in this family: lupus. {a}It's mostly in women of reproductive age. {b}The oral lesion has a red center, with fine white striae radiating around it, like a brush border. {c}Unlike lichen planus, it's usually asymmetric. {d}Common sites are the hard palate, buccal mucosa, and gingiva.
-{e}Systemic lupus needs four or more of the ten criteria. {f}Anti-DNA and anti-Smith antibodies are almost pathognomonic. {g}Antinuclear antibodies are not. {i}And it responds to topical steroids more slowly than lichen planus.
+{h}The last one in this family: lupus. {a}It mostly affects women of reproductive age. {b}The oral lesion has a red center, with fine white lines around it, like the hairs of a brush. That's the brush border.
+{c}So how is it different from lichen planus? Lupus is usually asymmetric. Lichen planus is symmetric. {d}Look at the hard palate, the buccal mucosa, and the gingiva.
+{e}To diagnose systemic lupus, you need at least four of the ten criteria. {f}In the blood, anti-DNA, and anti-Smith antibodies, are almost pathognomonic. {g}Antinuclear antibodies are not, because other rheumatic diseases have them too.
+{i}And one last difference. Lupus responds to topical steroids more slowly than lichen planus.
 
 ## quiz3
-{q1}Question six. A white, lace-like lesion on one cheek, touching an amalgam filling. What is the best next step?
+{q1}Your turn! Question six. A white, lace-like lesion, on one cheek only. It touches an amalgam filling. What's the best next step?
 [wait 5 w1]
-{a1}B, replace the filling. This is a contact reaction.
+{a1}It's B, replace the filling. One side only, right next to amalgam? That's a contact reaction.
 [wait 0.8 g1]
 {q2}Question seven. Which finding is almost pathognomonic for systemic lupus?
 [wait 5 w2]
-{a2}D, anti-Smith antibodies. Antinuclear antibodies appear in other rheumatic diseases too.
+{a2}The answer is D, anti-Smith antibodies. Don't fall for antinuclear antibodies. They appear in other rheumatic diseases too.
 [wait 0.8 g2]
 {q3}Question eight. Which form of lichen planus is the most disabling?
 [wait 4 w3]
-{a3}A, ulcerative.
+{a3}It's A, ulcerative.
 
 ## allergic
-{h}Family four: allergic reactions. You've met the contact reaction. The other one is allergy to toothpaste or mouthwash. {a}The usual suspects are cinnamon and carvone. {b}The gingiva turns fiery red and swollen.
+{h}Family four: allergic reactions. You've already met the contact reaction. The other one is an allergy to toothpaste, or mouthwash. {a}The usual suspects are the flavours, like cinnamon, and carvone.
+{b}The gingiva turns fiery red, and swollen. Stop using the product, and it heals.
 
 ## smokeless
-{h}Family five: toxic reactions. Smokeless tobacco leaves a wrinkled area where it's held. {a}The mucosa usually recovers within a couple of months, {b}but the gingival recession is irreversible.
+{h}Family five: toxic reactions. First, smokeless tobacco. It leaves a white, wrinkled area, exactly where it's held. {a}Stop the habit, and the mucosa usually recovers in a couple of months. {b}But the gingival recession stays. It's irreversible.
 
 ## smoker
-{h}Smoker's palate is white, with red dots. {a}Those dots are the openings of accessory salivary glands. {b}The cause is probably heat, more than chemicals.
-{c}Smoker's keratosis may regress after quitting. {d}If a patch under the tongue stays, it's leukoplakia, and it must be biopsied.
+{h}Smoker's palate is white, with red dots. And the classic question is: what are those dots? {a}They're the openings of accessory salivary glands. They stand out, because the mucosa around them has turned white.
+{b}The cause is probably the heat, more than the chemicals.
+{c}Smoker's keratosis is different. It's a white patch, that may go away after quitting. {d}But if a patch under the tongue stays, it's leukoplakia, and it must be biopsied.
 
 ## trauma
-{h}Family six: mechanical trauma. {a}Morsicatio is habitual cheek or lip chewing. The surface looks shredded, without ulcers. {a2}It's three times more common in women, and it needs only reassurance.
-{b}Frictional hyperkeratosis is white, with no red at all, {b2}often on an edentulous ridge. {b3}Remove the friction, and wait for it to clear. That's how you tell it from leukoplakia.
+{h}Family six: mechanical trauma. {a}Morsicatio means chewing your own cheek, or lip, without noticing. The surface looks shredded, but there are no ulcers. {a2}It's three times more common in women, and it only needs reassurance.
+{b}Frictional hyperkeratosis is like a callus on your hand. Constant rubbing makes extra keratin. So it's white, with no red at all, {b2}often on a ridge with no teeth.
+{b3}And how do you tell it from leukoplakia? Remove the friction, and wait. Friction heals. Leukoplakia stays.
 
 ## geographic
-{h}Family seven: the other lesions, all benign. {a}Geographic tongue has red patches with a white border, and it migrates. {b}The red areas have lost their filiform papillae. {c}It gets worse with stress, and it's linked to pustular psoriasis. {d}No special treatment is required.
+{h}Family seven: the others. And you can relax, because all of these are benign! {a}Geographic tongue has red patches, with a white border. And it moves! That's why it's also called benign migratory glossitis.
+{b}The red areas have lost their filiform papillae. {c}It gets worse with stress, and it's linked to pustular psoriasis. {d}It needs no special treatment.
 
 ## leukoedema
-{h}Leukoedema is a white veil, often on both cheeks. {a}Stretch the mucosa, and it fades. {b}It's a normal variant, and needs no treatment.
+{h}Leukoedema looks like a thin white veil, often on both cheeks. {a}And there's a simple test. Stretch the mucosa, and the white fades. Let go, and it comes back. {b}It's just a normal variant, so it needs no treatment.
 
 ## wsn
-{h}White sponge nevus is inherited, autosomal dominant. {a}The mutation is in keratin four and keratin thirteen. {b}It usually starts in adolescence, {c}and it's totally benign.
+{h}White sponge nevus is inherited, and it's autosomal dominant. {a}The mutation is in the genes for keratin four, and keratin thirteen. {b}It usually appears in adolescence, {c}and it's totally benign.
 
 ## hairy
-{h}Hairy tongue means the filiform papillae don't shed, and grow longer than three millimeters, {a}commonly on the posterior third. {b}Don't confuse it with hairy leukoplakia, which is viral, and on the lateral border. {c}Treat it by scraping the tongue, and removing the predisposing factors.
+{h}Hairy tongue isn't really hair. The filiform papillae don't shed, so they keep growing, longer than three millimeters. {a}It's common on the back third of the tongue.
+{b}Don't confuse it with hairy leukoplakia. That one is a virus, on the side of the tongue. {c}The treatment is simple. Scrape the tongue, and remove the predisposing factors.
 
 ## tonguemap
-{h}Four tongue lesions get mixed up, so use the site. {mrg}Center of the posterior dorsum, red and oval: median rhomboid glossitis. {hair}Posterior third, long papillae: hairy tongue. {ohl}Lateral border, white corrugations: hairy leukoplakia. {geo}Red patches that keep moving: geographic tongue.
+{h}Four tongue lesions are easy to mix up. So let the site decide. {mrg}Red and oval, in the center, at the back: median rhomboid glossitis. {hair}Long papillae, on the back third: hairy tongue.
+{ohl}White vertical lines, on the side: hairy leukoplakia. {geo}Red patches that keep moving: geographic tongue.
 
 ## quiz4
-{q1}Question nine. A white veil on both cheeks, that fades when you stretch the mucosa. What is it?
+{q1}Last two questions. Question nine. A white veil on both cheeks, that fades when you stretch the mucosa. What is it?
 [wait 4 w1]
-{a1}C, leukoedema.
+{a1}It's C, leukoedema. The stretch test gives it away.
 [wait 0.8 g1]
 {q2}Question ten. In smoker's palate, what are the red dots?
 [wait 5 w2]
-{a2}D, the openings of accessory salivary glands.
+{a2}The answer is D, the openings of accessory salivary glands.
 
 ## numbers
-{h}Now a fast recap. First, the numbers. {n1}Biopsy after two weeks without healing. {n2}Erythroplakia: ninety-one percent carcinoma. {n3}Submucous fibrosis: eight percent in ten years. {n4}Lichen planus: up to one point three percent. {n5}Replace the filling: ninety percent improve. {n6}Lupus: four criteria. {n7}Hairy tongue: over three millimeters.
+{h}Now, a recap of both parts. First, the numbers. {n1}Biopsy, after two weeks without healing. {n2}Erythroplakia: ninety-one percent carcinoma. {n3}Submucous fibrosis: eight percent in ten years.
+{n4}Lichen planus: up to one point three percent. {n5}Replace the filling: ninety percent improve. {n6}Lupus: four criteria. {n7}Hairy tongue: over three millimeters.
 
 ## clues
-{h}Next, the clue words. {c1}Diffuse red border: erythematous candidiasis. {c2}Sharp red border: erythroplakia. {c3}Vertical corrugations: hairy leukoplakia. {c4}Fibrous bands: submucous fibrosis. {c5}Wickham's striae: lichen planus. {c6}Peels when rubbed: pemphigoid. {c7}Brush border: lupus. {c8}Fades when stretched: leukoedema.
+{h}Next, the clue words. {c1}Diffuse red border: erythematous candidiasis. {c2}Sharp red border: erythroplakia. {c3}Vertical corrugations: hairy leukoplakia. {c4}Fibrous bands: submucous fibrosis.
+{c5}Wickham's striae: lichen planus. {c6}Peels when rubbed: pemphigoid. {c7}Brush border: lupus. {c8}Fades when stretched: leukoedema.
 
 ## risk
-{h}Finally, cancer risk. {a}Highest: erythroplakia, and proliferative verrucous leukoplakia. {b}Definite: leukoplakia, chronic plaque-type candidiasis, and submucous fibrosis. {c}Small: lichen planus. {d}And none: hairy leukoplakia, leukoedema, white sponge nevus, morsicatio, and frictional hyperkeratosis.
+{h}Finally, which ones can become cancer? {a}Highest: erythroplakia, and proliferative verrucous leukoplakia. {b}Definite: leukoplakia, chronic plaque-type candidiasis, and submucous fibrosis.
+{c}Small: lichen planus. {d}And none: hairy leukoplakia, leukoedema, white sponge nevus, morsicatio, and frictional hyperkeratosis.
 
 ## outro
-{h}That's all seven families. {a}Come back to the ten questions the day before your exam. Good luck!
+{h}And that's all seven families! {a}Come back to the ten questions the day before your exam. You've got this. Good luck!

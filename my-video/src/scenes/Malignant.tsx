@@ -1,5 +1,7 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
+import { Epithelium } from "../kit/Epithelium";
+import { Field, RuledOut } from "../kit/Explain";
 import { Cue, Phase, useProgress } from "../kit/motion";
 import { Fact, Ident, K, Lesion, Page, Photo, Swatch, Tip, Title } from "../kit/parts";
 import { Quiz } from "../kit/Quiz";
@@ -8,14 +10,52 @@ import { C, DISPLAY } from "../theme";
 
 export const Leukoplakia: React.FC = () => (
   <Page family={2} done={0.18}>
-    <Phase from="start" to="c">
+    <Phase from="x" to="b">
+      <div style={{ position: "absolute", left: 96, top: 172, width: 860 }}>
+        <Title size={96}>A diagnosis of exclusion</Title>
+        <div style={{ display: "flex", flexDirection: "column", gap: 34, marginTop: 60 }}>
+          <RuledOut at="x1">Candida?</RuledOut>
+          <RuledOut at="x2">Friction?</RuledOut>
+          <RuledOut at="x3">Lichen planus?</RuledOut>
+        </div>
+        <Tip at="x4" style={{ marginTop: 56, fontSize: 52 }}>
+          Nothing explains it? <b>Leukoplakia</b>
+        </Tip>
+      </div>
+      <Photo name="leuko-homo" width={780} height={720} style={{ position: "absolute", right: 96, top: 172 }} />
+    </Phase>
+    <Phase from="start" to="x">
       <Lesion title="Leukoplakia" titleSize={120} photo={<Photo name="leuko-homo" width={860} height={645} caption="Homogeneous leukoplakia" />}>
-        <Ident items={[["Colour", <><Swatch kind="white" />White</>], ["Age", "Over 50"], ["Sex", "More in men"]]} />
-        <Fact at="a" size={48}>
-          A <K>diagnosis of exclusion</K>: every other known white lesion is ruled out first
+        <Fact at="h" size={52}>
+          <Swatch kind="white" size={46} />
+          White plaque, potentially malignant
         </Fact>
-        <Fact at="b" size={48}>
+        <Fact at="a" size={52}>
+          A <K>diagnosis of exclusion</K>
+        </Fact>
+      </Lesion>
+    </Phase>
+    <Phase from="b" to="c">
+      <Lesion title="Leukoplakia" titleSize={120} photo={<Photo name="leuko-homo" width={860} height={645} caption="Homogeneous leukoplakia" />}>
+        <Ident
+          at="b"
+          items={[
+            [
+              "Colour",
+              <>
+                <Swatch kind="white" />
+                White
+              </>,
+            ],
+            ["Age", "Over 50"],
+            ["Sex", "More in men"],
+          ]}
+        />
+        <Fact at="b" size={52}>
           Prevalence <K>1.5 to 2.6%</K>
+        </Fact>
+        <Fact at="b" size={52}>
+          Every other known white lesion is ruled out first
         </Fact>
       </Lesion>
     </Phase>
@@ -28,7 +68,10 @@ export const Leukoplakia: React.FC = () => (
       <Cue at="d" style={{ position: "absolute", right: 96, top: 172, width: 840 }}>
         <Photo name="leuko-nonhomo" width={840} height={560} position="50% 60%" />
         <div style={{ fontSize: 56, fontWeight: 750, marginTop: 22 }}>
-          Non-homogeneous: <span style={{ color: C.blood }}>higher risk</span>
+          Non-homogeneous
+          <Cue at="e" how="note" style={{ display: "inline", color: C.blood }}>
+            : higher risk
+          </Cue>
         </div>
         <div style={{ fontSize: 44 }}>Red and white. Also called speckled leukoplakia or erythroleukoplakia</div>
       </Cue>
@@ -44,7 +87,19 @@ export const Erythroplakia: React.FC = () => (
         titleSize={118}
         photo={<Photo name="erythroplakia" width={860} height={640} position="50% 40%" rings={[{ at: "h", x: 49, y: 38, rx: 16, ry: 30, rotate: 12, label: "Sharp border", labelX: 6, labelY: 6 }]} />}
       >
-        <Ident items={[["Colour", <><Swatch kind="red" />Fiery red</>], ["Sex", "Equal"], ["Prevalence", "0.02 to 0.1%"]]} />
+        <Ident
+          items={[
+            [
+              "Colour",
+              <>
+                <Swatch kind="red" />
+                Fiery red
+              </>,
+            ],
+            ["Sex", "Equal"],
+            ["Prevalence", "0.02 to 0.1%"],
+          ]}
+        />
         <Fact at="h" size={48}>
           A red patch that <K>cannot be explained</K> by any other disease
         </Fact>
@@ -53,7 +108,27 @@ export const Erythroplakia: React.FC = () => (
         </Fact>
       </Lesion>
     </Phase>
-    <Phase from="b" to="end!" background={C.deep}>
+    <Phase from="d" to="end!">
+      {(
+        [
+          ["d", "Leukoplakia", "leuko-homo", "white", "Common", "Can sometimes become cancer"],
+          ["d2", "Erythroplakia", "erythroplakia", "red", "Rare", "Frequently a step before cancer"],
+        ] as [string, string, string, "white" | "red", string, string][]
+      ).map(([at, name, photo, kind, often, risk], i) => (
+        <Cue key={name} at={at} style={{ position: "absolute", left: i ? 984 : 96, top: 172, width: 840 }}>
+          <Photo name={photo} width={840} height={500} position="50% 42%" />
+          <Title size={84} style={{ marginTop: 34 }}>
+            {name}
+          </Title>
+          <div style={{ fontSize: 50, marginTop: 20 }}>
+            <Swatch kind={kind} size={44} />
+            <b>{often}</b>
+          </div>
+          <div style={{ fontSize: 50, color: C.blood, fontWeight: 700, marginTop: 10 }}>{risk}</div>
+        </Cue>
+      ))}
+    </Phase>
+    <Phase from="b" to="d" background={C.deep}>
       <div style={{ position: "absolute", left: 96, top: 120, right: 96, color: C.white }}>
         <div style={{ fontFamily: DISPLAY, fontWeight: 780, fontSize: 440, lineHeight: 0.85, letterSpacing: "-0.05em" }}>91%</div>
         <div style={{ fontSize: 58, marginTop: 56, lineHeight: 1.2, width: 1560 }}>showed invasive carcinoma or carcinoma in situ. The other 9% showed moderate or severe dysplasia</div>
@@ -87,7 +162,19 @@ export const Pvl: React.FC = () => (
     </Phase>
     <Phase from="h" to="end!">
       <Lesion title="Proliferative verrucous leukoplakia" titleSize={86} photo={<Photo name="pvl" width={860} height={645} />}>
-        <Ident items={[["Colour", <><Swatch kind="white" />White</>], ["Site", "Lower gingiva"], ["Malignant risk", "Very high"]]} />
+        <Ident
+          items={[
+            [
+              "Colour",
+              <>
+                <Swatch kind="white" />
+                White
+              </>,
+            ],
+            ["Site", "Lower gingiva"],
+            ["Malignant risk", "Very high"],
+          ]}
+        />
         <Fact at="a">
           <K>Older women</K>. It spreads, and it <K>recurs</K> after treatment
         </Fact>
@@ -159,54 +246,131 @@ export const PmdTx: React.FC = () => (
         </Step>
       </div>
     </Phase>
-    <Phase from="d" to="end!">
-      <div style={{ position: "absolute", left: 96, right: 96, top: 172 }}>
-        <Title>Why follow up after surgery?</Title>
-        <Fact at="d" size={52} style={{ marginTop: 40, width: 1600 }}>
+    <Phase from="d" to="e">
+      <div style={{ position: "absolute", left: 96, top: 172, width: 800, display: "flex", flexDirection: "column", gap: 38 }}>
+        <Title size={92}>Why isn’t surgery the end?</Title>
+        <Fact at="d" size={50}>
           Carcinoma is almost equally common <K>with or without surgery</K>
         </Fact>
-        <Tip at="d" style={{ marginTop: 36, fontSize: 50, padding: "30px 40px" }}>
+        <Fact at="d2" size={50}>
+          <K>Field cancerization:</K> the mucosa looks normal, but its genes are damaged
+        </Fact>
+        <Fact at="d3" size={50}>
+          Cancer can still start there
+        </Fact>
+      </div>
+      <div style={{ position: "absolute", right: 96, top: 230 }}>
+        <Field show="d" cut="d" reveal="d2" back="d3" width={860} height={620} />
+      </div>
+    </Phase>
+    <Phase from="e" to="end!">
+      <div style={{ position: "absolute", left: 96, right: 96, top: 172 }}>
+        <Title>So keep checking</Title>
+        <Tip at="e" style={{ marginTop: 50, fontSize: 50, padding: "30px 40px" }}>
           <b>Field cancerization:</b> genetic damage in the normal-looking mucosa around the lesion
         </Tip>
       </div>
-      <div style={{ position: "absolute", left: 96, top: 740 }}>
+      <div style={{ position: "absolute", left: 96, top: 660 }}>
         <Timeline />
       </div>
     </Phase>
   </Page>
 );
 
+/** Collagen builds up under the epithelium. */
+const Arecoline: React.FC = () => {
+  const p = useProgress("a2", 150);
+  return (
+    <div style={{ position: "absolute", right: 96, top: 172, width: 960 }}>
+      <Epithelium fibrosis={p} atrophy={0.35 * p} style={{ width: 960, height: 600 }} />
+      <div style={{ display: "flex", justifyContent: "space-between", fontSize: 48, marginTop: 26 }}>
+        <Cue at="a2">
+          <K>More collagen</K> built, less broken down
+        </Cue>
+      </div>
+      <Cue at="a3" style={{ fontSize: 48, marginTop: 10 }}>
+        The soft tissue slowly turns <K>stiff</K>
+      </Cue>
+    </div>
+  );
+};
+
 export const Osf: React.FC = () => (
   <Page family={2} done={0.82}>
-    <Lesion title="Oral submucous fibrosis" photo={<Photo name="osf" width={820} height={610} caption="Pale, marbled buccal mucosa" />} textWidth={860}>
-      <Fact at="h" size={46}>
-        Cause: <K>areca nut</K>
-        <Cue at="a" style={{ display: "inline" }} how="note">
-          . Its alkaloid <K>arecoline</K> disturbs collagen
-        </Cue>
-      </Fact>
-      <div>
-        {(
-          [
-            ["b", 1, <>First: <K>erythematous lesions</K>, sometimes petechiae and vesicles</>],
-            ["c", 2, <>Then: pale, <K>marbled</K> mucosa</>],
-            ["d", 3, <>Most prominent: <K>fibrous bands</K>, thin epithelium</>],
-            ["e", 4, <>Mouth opening limited, spicy food burns</>],
-          ] as [string, number, React.ReactNode][]
-        ).map(([at, n, text]) => (
-          <Cue key={n} at={at} style={{ display: "flex", gap: 26, borderTop: `2px solid ${C.line}`, padding: "15px 0", fontSize: 42, lineHeight: 1.2 }}>
-            <span style={{ fontFamily: DISPLAY, fontWeight: 780, color: C.blood, width: 34, flexShrink: 0 }}>{n}</span>
-            <span>{text}</span>
-          </Cue>
-        ))}
+    <Phase from="a" to="b">
+      <div style={{ position: "absolute", left: 96, top: 172, width: 740, display: "flex", flexDirection: "column", gap: 34 }}>
+        <Title size={92}>Oral submucous fibrosis</Title>
+        <Fact at="h" size={50}>
+          Cause: chewing <K>areca nut</K>
+        </Fact>
+        <Fact at="a" size={50}>
+          Its alkaloid: <K>arecoline</K>
+        </Fact>
       </div>
-      <Fact at="f">Stop the habit: early lesions may regress</Fact>
-      <Fact at="g" style={{ position: "absolute", left: 908, top: 710, width: 820, fontSize: 48, display: "flex", alignItems: "center", gap: 28 }}>
-        <span style={{ fontFamily: DISPLAY, fontWeight: 780, fontSize: 130, lineHeight: 0.9, color: C.blood }}>8%</span>
-        <span>malignant transformation over 10 years</span>
-      </Fact>
-    </Lesion>
+      <Arecoline />
+    </Phase>
+    <Rest />
   </Page>
+);
+
+const Rest: React.FC = () => (
+  <>
+    <Phase from="start" to="a">
+      <Lesion title="Oral submucous fibrosis" photo={<Photo name="osf" width={820} height={610} caption="Pale, marbled buccal mucosa" />} textWidth={860}>
+        <Fact at="h" size={50}>
+          Cause: chewing <K>areca nut</K>
+        </Fact>
+      </Lesion>
+    </Phase>
+    <Phase from="b" to="end!">
+      <Lesion title="Oral submucous fibrosis" photo={<Photo name="osf" width={820} height={610} caption="Pale, marbled buccal mucosa" />} textWidth={860}>
+        <Fact at="h" size={46}>
+          Cause: <K>areca nut</K>
+          <Cue at="a" style={{ display: "inline" }} how="note">
+            . Its alkaloid <K>arecoline</K> disturbs collagen
+          </Cue>
+        </Fact>
+        <div>
+          {(
+            [
+              [
+                "b",
+                1,
+                <>
+                  First: <K>erythematous lesions</K>, sometimes petechiae and vesicles
+                </>,
+              ],
+              [
+                "c",
+                2,
+                <>
+                  Then: pale, <K>marbled</K> mucosa
+                </>,
+              ],
+              [
+                "d",
+                3,
+                <>
+                  Most prominent: <K>fibrous bands</K>, thin epithelium
+                </>,
+              ],
+              ["e", 4, <>Mouth opening limited, spicy food burns</>],
+            ] as [string, number, React.ReactNode][]
+          ).map(([at, n, text]) => (
+            <Cue key={n} at={at} style={{ display: "flex", gap: 26, borderTop: `2px solid ${C.line}`, padding: "15px 0", fontSize: 42, lineHeight: 1.2 }}>
+              <span style={{ fontFamily: DISPLAY, fontWeight: 780, color: C.blood, width: 34, flexShrink: 0 }}>{n}</span>
+              <span>{text}</span>
+            </Cue>
+          ))}
+        </div>
+        <Fact at="f">Stop the habit: early lesions may regress</Fact>
+        <Fact at="g" style={{ position: "absolute", left: 908, top: 710, width: 820, fontSize: 48, display: "flex", alignItems: "center", gap: 28 }}>
+          <span style={{ fontFamily: DISPLAY, fontWeight: 780, fontSize: 130, lineHeight: 0.9, color: C.blood }}>8%</span>
+          <span>malignant transformation over 10 years</span>
+        </Fact>
+      </Lesion>
+    </Phase>
+  </>
 );
 
 export const Quiz2: React.FC = () => (

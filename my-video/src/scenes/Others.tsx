@@ -10,7 +10,18 @@ import { useAt } from "../timing";
 export const Allergic: React.FC = () => (
   <Page family={4} done={1}>
     <Lesion title="Toothpaste and mouthwash allergy" titleSize={86} photo={<Photo name="dentifrice" width={860} height={620} caption="Reaction to toothpaste" />}>
-      <Ident items={[["Colour", <><Swatch kind="red" />Fiery red</>], ["How common", "Rare"]]} />
+      <Ident
+        items={[
+          [
+            "Colour",
+            <>
+              <Swatch kind="red" />
+              Fiery red
+            </>,
+          ],
+          ["How common", "Rare"],
+        ]}
+      />
       <Fact at="a" size={50}>
         Usual suspects: <K>cinnamon</K> and <K>carvone</K>
       </Fact>
@@ -43,8 +54,23 @@ export const Smokeless: React.FC = () => (
 export const Smoker: React.FC = () => (
   <Page family={5} done={1}>
     <Phase from="start" to="c">
-      <Lesion title="Smoker’s palate" titleSize={108} photo={<Photo name="smoker-palate" width={860} height={740} position="50% 55%" rings={[{ at: "a", x: 66, y: 52, rx: 15, ry: 13, label: "Salivary gland openings", labelX: 40, labelY: 82 }]} />}>
-        <Ident items={[["Colour", <><Swatch kind="both" />White, red dots</>], ["Sex", "More in men"]]} />
+      <Lesion
+        title="Smoker’s palate"
+        titleSize={108}
+        photo={<Photo name="smoker-palate" width={860} height={740} position="50% 55%" rings={[{ at: "a", x: 66, y: 52, rx: 15, ry: 13, label: "Salivary gland openings", labelX: 40, labelY: 82 }]} />}
+      >
+        <Ident
+          items={[
+            [
+              "Colour",
+              <>
+                <Swatch kind="both" />
+                White, red dots
+              </>,
+            ],
+            ["Sex", "More in men"],
+          ]}
+        />
         <Fact at="a" size={50}>
           Red dots: openings of <K>accessory salivary glands</K>
         </Fact>
@@ -104,8 +130,24 @@ export const Trauma: React.FC = () => (
 
 export const Geographic: React.FC = () => (
   <Page family={7} done={0.3}>
-    <Lesion title="Geographic tongue" titleSize={100} photo={<Photo name="geo-side" width={860} height={680} rings={[{ at: "a", x: 46, y: 47, rx: 13, ry: 15, label: "White border", labelX: 58, labelY: 24 }]} />}>
-      <Ident items={[["Colour", <><Swatch kind="both" />Red, white edge</>], ["Sex", "Equal"], ["Treatment", "None"]]} />
+    <Lesion
+      title="Geographic tongue"
+      titleSize={100}
+      photo={<Photo name="geo-side" width={860} height={680} rings={[{ at: "a", x: 46, y: 47, rx: 13, ry: 15, label: "White border", labelX: 58, labelY: 24 }]} />}
+    >
+      <Ident
+        items={[
+          [
+            "Colour",
+            <>
+              <Swatch kind="both" />
+              Red, white edge
+            </>,
+          ],
+          ["Sex", "Equal"],
+          ["Treatment", "None"],
+        ]}
+      />
       <Fact at="a" size={46}>
         It <K>migrates</K> from place to place
       </Fact>
@@ -125,7 +167,18 @@ export const Geographic: React.FC = () => (
 export const Leukoedema: React.FC = () => (
   <Page family={7} done={0.5}>
     <Lesion title="Leukoedema" titleSize={120} photo={<Photo name="leukoedema" width={860} height={645} position="30% 40%" />}>
-      <Ident items={[["Colour", <><Swatch kind="white" />White veil</>], ["Site", "Buccal, bilateral"]]} />
+      <Ident
+        items={[
+          [
+            "Colour",
+            <>
+              <Swatch kind="white" />
+              White veil
+            </>,
+          ],
+          ["Site", "Buccal, bilateral"],
+        ]}
+      />
       <Tip at="a" style={{ fontSize: 52 }}>
         <b>Stretch it, and it fades</b>
       </Tip>
@@ -142,7 +195,19 @@ export const Leukoedema: React.FC = () => (
 export const Wsn: React.FC = () => (
   <Page family={7} done={0.72}>
     <Lesion title="White sponge nevus" titleSize={100} photo={<Photo name="wsn" width={860} height={620} caption="Thick, folded white mucosa" />}>
-      <Ident items={[["Colour", <><Swatch kind="white" />White</>], ["Cancer risk", "None"], ["Rare", "Under 1 in 200,000"]]} />
+      <Ident
+        items={[
+          [
+            "Colour",
+            <>
+              <Swatch kind="white" />
+              White
+            </>,
+          ],
+          ["Cancer risk", "None"],
+          ["Rare", "Under 1 in 200,000"],
+        ]}
+      />
       <Fact at="h" size={50}>
         <K>Autosomal dominant</K>
       </Fact>
@@ -208,7 +273,10 @@ export const TongueMap: React.FC = () => {
     interpolate(f, [at(from), at(from) + 22], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) *
     (to ? interpolate(f, [at(to) - 2, at(to) + 14], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1);
   const move = (values: [string, number][]) =>
-    values.reduce((now, [cue, target]) => now + (target - now) * interpolate(f, [at(cue) - 6, at(cue) + 30], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }), 0.35);
+    values.reduce(
+      (now, [cue, target]) => now + (target - now) * interpolate(f, [at(cue) - 6, at(cue) + 30], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }),
+      0.35,
+    );
   const current = SITES.filter(([cue]) => f >= at(cue)).pop()?.[0];
   return (
     <Page family={7} done={1}>
